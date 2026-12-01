@@ -103,6 +103,7 @@ export default function Header() {
   const [hotelsOpen, setHotelsOpen] = useState(false);
 
   const contact = getHeaderContact(pathname);
+  const general = contact.label === "Supraja Hotels";
 
   const closeMenu = () => {
     setMobileOpen(false);
@@ -114,17 +115,17 @@ export default function Header() {
     pathname.startsWith("/saket-banquet-hall");
 
   return (
-    <header className="sticky top-0 z-50 m-0 block border-0 bg-white shadow-none">
-      <div className="container-custom flex items-center justify-between px-4 py-4">
+    <header className="sticky top-0 z-50 m-0 block bg-white/95 backdrop-blur-md !border-b !border-[#e6e0d6]">
+      <div className="container-custom flex items-center justify-between gap-3 py-3.5">
         <Link
           href="/"
-          className="text-2xl font-bold text-blue-800"
+          className="shrink-0 text-xl font-semibold tracking-tight text-[#10263c] xl:text-2xl"
           onClick={closeMenu}
         >
           Supraja Hotels
         </Link>
 
-        <nav className="hidden items-center gap-7 lg:flex">
+        <nav className="hidden items-center gap-4 lg:flex xl:gap-6">
           <Link
             href="/"
             className={`text-sm font-semibold transition hover:text-amber-700 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-blue-800 ${
@@ -198,25 +199,23 @@ export default function Header() {
 
         <div className="hidden items-center gap-3 lg:flex">
           <a
-            href={`tel:+91${contact.phone}`}
-            aria-label={`Call ${contact.label} at ${contact.phone}`}
-            className="flex items-center gap-2 rounded-full bg-blue-800 px-5 py-2.5 text-sm font-semibold text-white transition hover:bg-blue-900"
+            href={general ? "/contact" : `tel:+91${contact.phone}`}
+            aria-label={general ? "Choose a hotel to call" : `Call ${contact.label} at ${contact.phone}`}
+            className="flex items-center gap-2 rounded-full bg-[#10263c] px-4 py-2.5 text-sm font-semibold text-white transition hover:bg-blue-900"
           >
             <Phone size={16} />
-            {contact.phone}
+            {general ? "Choose Hotel" : contact.phone}
           </a>
 
           <a
-            href={`https://wa.me/91${
-              contact.whatsapp
-            }?text=${encodeURIComponent(contact.whatsappText)}`}
-            target="_blank"
+            href={general ? "/contact" : `https://wa.me/91${contact.whatsapp}?text=${encodeURIComponent(contact.whatsappText)}`}
+            target={general ? undefined : "_blank"}
             rel="noopener noreferrer"
-            aria-label={`Contact ${contact.label} on WhatsApp`}
-            className="flex items-center gap-2 rounded-full bg-green-600 px-5 py-2.5 text-sm font-semibold text-white transition hover:bg-green-700"
+            aria-label={general ? "Check hotel availability" : `Contact ${contact.label} on WhatsApp`}
+            className="flex items-center gap-2 rounded-full bg-green-700 px-4 py-2.5 text-sm font-semibold text-white transition hover:bg-green-700"
           >
             <MessageCircle size={16} />
-            WhatsApp
+            {general ? "Check Rooms" : "WhatsApp"}
           </a>
         </div>
 
@@ -327,27 +326,25 @@ export default function Header() {
 
           <div className="mt-4 grid grid-cols-2 gap-3">
             <a
-              href={`tel:+91${contact.phone}`}
+              href={general ? "/contact" : `tel:+91${contact.phone}`}
               onClick={closeMenu}
-              aria-label={`Call ${contact.label} at ${contact.phone}`}
+              aria-label={general ? "Choose a hotel to call" : `Call ${contact.label} at ${contact.phone}`}
               className="flex items-center justify-center gap-2 rounded-full bg-blue-800 px-4 py-3 text-sm font-semibold text-white"
             >
               <Phone size={16} />
-              {contact.phone}
+              {general ? "Choose Hotel" : contact.phone}
             </a>
 
             <a
-              href={`https://wa.me/91${
-                contact.whatsapp
-              }?text=${encodeURIComponent(contact.whatsappText)}`}
-              target="_blank"
+              href={general ? "/contact" : `https://wa.me/91${contact.whatsapp}?text=${encodeURIComponent(contact.whatsappText)}`}
+              target={general ? undefined : "_blank"}
               rel="noopener noreferrer"
               onClick={closeMenu}
-              aria-label={`Contact ${contact.label} on WhatsApp`}
+              aria-label={general ? "Check hotel availability" : `Contact ${contact.label} on WhatsApp`}
               className="flex items-center justify-center gap-2 rounded-full bg-green-600 px-4 py-3 text-sm font-semibold text-white"
             >
               <MessageCircle size={16} />
-              WhatsApp
+              {general ? "Check Rooms" : "WhatsApp"}
             </a>
           </div>
         </div>

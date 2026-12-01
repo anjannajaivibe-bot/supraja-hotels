@@ -40,7 +40,7 @@ export default function FloatingSubscribe() {
       <button
         type="button"
         onClick={() => { setOpen(true); setStatus("idle"); }}
-        className="fixed bottom-20 right-4 z-[9998] inline-flex min-h-12 items-center gap-2 rounded-full bg-amber-400 px-4 text-sm font-bold text-slate-950 shadow-xl transition hover:bg-amber-300 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-600 md:bottom-44 md:right-5"
+        className="fixed bottom-44 right-5 z-[9998] hidden min-h-11 items-center gap-2 rounded-full border border-slate-200 bg-white px-3 text-xs font-semibold text-slate-700 shadow-sm transition hover:bg-amber-50 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-600 md:inline-flex"
         aria-label="Subscribe for Supraja Hotels updates"
       >
         <Bell size={18} aria-hidden="true" />

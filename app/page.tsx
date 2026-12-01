@@ -60,22 +60,22 @@ export default function HomePage() {
   return (
     <main className="bg-white pb-20 text-slate-900 md:pb-0">
       <section
-        className="relative isolate flex min-h-[610px] items-center overflow-hidden bg-slate-950 text-white md:min-h-[660px] lg:min-h-[690px]"
+        className="relative isolate flex min-h-[490px] items-center overflow-hidden bg-[#10263c] text-white md:min-h-[590px] lg:min-h-[650px]"
       >
         <SmartImage src="/media/home-hero/supraja-hotels-home-hero-poster.webp" alt="" fill isHero className="object-cover object-center" sizes="100vw" />
         <DeferredHeroVideo />
-        <div className="absolute inset-0 z-10 bg-gradient-to-r from-slate-950/90 via-slate-950/48 to-transparent" aria-hidden="true" />
+        <div className="absolute inset-0 z-10 bg-gradient-to-r from-slate-950/85 via-slate-950/45 to-slate-950/10" aria-hidden="true" />
         <div className="absolute inset-0 z-10 bg-gradient-to-t from-slate-950/82 via-slate-950/10 to-slate-950/8" aria-hidden="true" />
         <div className="container-custom relative z-20 w-full py-14 md:py-16 lg:py-20">
-          <div className="max-w-[900px]">
+          <div className="max-w-[790px]">
             <p className="text-xs font-bold uppercase tracking-[0.28em] text-amber-300 sm:text-sm">Supraja Hotels · Hyderabad</p>
-            <h1 className="mt-4 text-4xl font-semibold leading-[1.08] sm:text-5xl md:text-[3.5rem] lg:text-[4rem]">Hotels in Hyderabad, Close to Where You Need to Be</h1>
+            <h1 className="mt-4 text-[2.25rem] font-semibold leading-[1.12] sm:text-5xl md:text-[3.5rem] lg:text-[4rem] text-balance">Hotels in Hyderabad, Close to Where You Need to Be</h1>
             <p className="mt-5 max-w-3xl text-base leading-7 text-white/90 sm:text-lg sm:leading-8">
               Choose a comfortable stay in <strong>Madhapur near HITEC City</strong> or <strong>Chandanagar near Lingampally, BHEL and Miyapur</strong>. Explore real hotel photos, compare locations and contact your preferred property directly.
             </p>
             <div className="mt-7 flex flex-col gap-3 sm:flex-row">
               <Link href="#choose-hotel" className="inline-flex min-h-12 items-center justify-center gap-2 rounded-full bg-white px-7 py-3 text-sm font-bold text-slate-950 shadow-xl transition hover:bg-amber-50">Choose Your Hotel <ArrowRight size={17} /></Link>
-              <a href="https://wa.me/919550776161?text=Hi%20I%20would%20like%20to%20check%20room%20availability%20at%20Supraja%20Hotels" target="_blank" rel="noopener noreferrer" className="inline-flex min-h-12 items-center justify-center gap-2 rounded-full bg-green-600 px-7 py-3 text-sm font-bold text-white shadow-xl transition hover:bg-green-700"><MessageCircle size={18} />Check Availability</a>
+              <a href="/contact" className="inline-flex min-h-12 items-center justify-center gap-2 rounded-full bg-green-600 px-7 py-3 text-sm font-bold text-white shadow-xl transition hover:bg-green-700"><MessageCircle size={18} />Check Availability</a>
             </div>
             <div className="mt-6 flex flex-wrap gap-x-6 gap-y-3 text-sm font-medium text-white/90">
               <span className="flex items-center gap-2"><CheckCircle2 size={17} className="text-amber-300" />Real hotel photos</span>
@@ -86,24 +86,7 @@ export default function HomePage() {
         </div>
       </section>
 
-      <section className="bg-white px-4 py-8">
-        <div className="container-custom">
-          <div className="grid gap-6 rounded-[1.75rem] border border-amber-200 bg-amber-50 p-7 shadow-sm md:grid-cols-[1fr_auto] md:items-center md:p-9">
-            <div>
-              <p className="text-xs font-bold uppercase tracking-[0.22em] text-amber-900">Supraja Direct Advantage</p>
-              <h2 className="mt-2 text-2xl font-semibold tracking-tight text-slate-950 md:text-3xl">Direct, Corporate, Long-Stay, Group and Day-Use Options</h2>
-              <p className="mt-3 max-w-3xl leading-7 text-slate-700">
-                Tell us what kind of stay you need and check the current direct option for your dates and preferred Supraja Hotel.
-              </p>
-            </div>
-            <Link href="/offers" className="inline-flex min-h-12 items-center justify-center gap-2 rounded-full bg-slate-950 px-7 text-sm font-bold text-white transition hover:bg-slate-800">
-              Explore Direct Advantages <ArrowRight size={16} />
-            </Link>
-          </div>
-        </div>
-      </section>
-
-      <section id="choose-hotel" className="bg-[#f7f5f1] px-4 py-14 lg:py-20">
+      <section id="choose-hotel" className="scroll-mt-24 bg-[#f7f5f1] py-12 lg:py-20">
         <div className="container-custom">
           <div className="flex flex-col justify-between gap-6 lg:flex-row lg:items-end">
             <div className="max-w-4xl">
@@ -116,20 +99,20 @@ export default function HomePage() {
             <Link href="/gallery" className="inline-flex items-center gap-2 self-start text-sm font-bold text-blue-800 hover:underline lg:self-auto"><Camera size={18} />Explore hotel photos</Link>
           </div>
 
-          <div className="mt-9 grid gap-6 lg:grid-cols-3">
+          <div className="mt-9 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
             {hotels.map((hotel) => (
-              <article key={hotel.slug} className="group overflow-hidden rounded-[1.75rem] bg-white shadow-[0_18px_50px_rgba(15,23,42,0.09)] transition duration-300 hover:-translate-y-1 hover:shadow-[0_24px_65px_rgba(15,23,42,0.14)]">
-                <Link href={`/hotels/${hotel.slug}`} className="relative block h-[300px] overflow-hidden bg-slate-100">
-                  <SmartImage src={hotel.images.hero} alt={hotel.seo.featuredImageAlt} fill className="object-cover transition duration-700 group-hover:scale-105" sizes="(max-width: 1024px) 100vw, 33vw" />
+              <article key={hotel.slug} className="group flex flex-col overflow-hidden rounded-2xl border border-[#e6e0d6] bg-white shadow-sm transition-shadow duration-300 hover:shadow-xl">
+                <Link href={`/hotels/${hotel.slug}`} className="relative block aspect-[4/3] overflow-hidden bg-slate-100">
+                  <SmartImage src={hotel.images.hero} alt={hotel.seo.featuredImageAlt} fill className="object-cover transition duration-700 group-hover:scale-105" sizes="(max-width: 767px) 100vw, (max-width: 1023px) 50vw, 33vw" />
                   <div className="absolute inset-0 bg-gradient-to-t from-black/65 via-transparent to-transparent" />
                   <div className="absolute inset-x-0 bottom-0 p-6 text-white">
                     <p className="flex items-center gap-2 text-sm font-semibold text-white/90"><MapPin size={16} />{hotel.location}</p>
                     <h3 className="mt-2 text-2xl font-semibold">{hotel.name}</h3>
                   </div>
                 </Link>
-                <div className="p-6">
+                <div className="flex flex-1 flex-col p-5 sm:p-6">
                   <p className="text-sm font-bold text-blue-800">{hotel.seo.focusKeyword}</p>
-                  <p className="mt-3 min-h-[84px] leading-7 text-slate-600">{hotelDescriptions[hotel.slug] || hotel.shortDescription}</p>
+                  <p className="mt-3 flex-1 leading-7 text-slate-600">{hotelDescriptions[hotel.slug] || hotel.shortDescription}</p>
                   <div className="mt-5 flex flex-wrap gap-2">
                     {hotel.seo.targetLocations.slice(0, 3).map((location) => <span key={location} className="rounded-full bg-slate-100 px-3 py-1.5 text-xs font-semibold text-slate-700">{location}</span>)}
                   </div>
@@ -141,6 +124,23 @@ export default function HomePage() {
                 </div>
               </article>
             ))}
+          </div>
+        </div>
+      </section>
+
+      <section className="bg-white px-4 py-8">
+        <div className="container-custom">
+          <div className="grid gap-6 rounded-[1.75rem] border border-amber-200 bg-[#f8f5ef] p-7 shadow-sm md:grid-cols-[1fr_auto] md:items-center md:p-9">
+            <div>
+              <p className="text-xs font-bold uppercase tracking-[0.22em] text-amber-900">Supraja Direct Advantage</p>
+              <h2 className="mt-2 text-2xl font-semibold tracking-tight text-slate-950 md:text-3xl">Direct, Corporate, Long-Stay, Group and Day-Use Options</h2>
+              <p className="mt-3 max-w-3xl leading-7 text-slate-700">
+                Tell us what kind of stay you need and check the current direct option for your dates and preferred Supraja Hotel.
+              </p>
+            </div>
+            <Link href="/offers" className="inline-flex min-h-12 items-center justify-center gap-2 rounded-full bg-slate-950 px-7 text-sm font-bold text-white transition hover:bg-slate-800">
+              Explore Direct Advantages <ArrowRight size={16} />
+            </Link>
           </div>
         </div>
       </section>
@@ -177,7 +177,7 @@ export default function HomePage() {
               </div>
               <div className="flex flex-col gap-3 sm:flex-row lg:flex-col">
                 <Link href="/hotels" className="inline-flex min-h-12 items-center justify-center gap-2 rounded-full bg-white px-7 py-3 text-sm font-bold text-slate-950">Choose a Hotel <ArrowRight size={16} /></Link>
-                <a href="https://wa.me/919550776161?text=Hi%20I%20would%20like%20to%20check%20room%20availability%20at%20Supraja%20Hotels" target="_blank" rel="noopener noreferrer" className="inline-flex min-h-12 items-center justify-center gap-2 rounded-full bg-green-600 px-7 py-3 text-sm font-bold text-white"><MessageCircle size={17} />WhatsApp</a>
+                <a href="/contact" className="inline-flex min-h-12 items-center justify-center gap-2 rounded-full bg-green-600 px-7 py-3 text-sm font-bold text-white"><MessageCircle size={17} />Check Availability</a>
               </div>
             </div>
           </div>
@@ -185,8 +185,8 @@ export default function HomePage() {
       </section>
 
       <div className="fixed inset-x-0 bottom-0 z-50 grid grid-cols-2 border-t border-slate-200 bg-white p-2 shadow-[0_-8px_30px_rgba(15,23,42,0.14)] md:hidden">
-        <a href="tel:+919550776161" className="inline-flex min-h-12 items-center justify-center gap-2 rounded-full text-sm font-bold text-slate-950"><Phone size={18} />Call</a>
-        <a href="https://wa.me/919550776161?text=Hi%20I%20would%20like%20to%20check%20room%20availability%20at%20Supraja%20Hotels" target="_blank" rel="noopener noreferrer" className="inline-flex min-h-12 items-center justify-center gap-2 rounded-full bg-green-600 text-sm font-bold text-white"><MessageCircle size={18} />Check Availability</a>
+        <a href="/#choose-hotel" className="inline-flex min-h-12 items-center justify-center gap-2 rounded-full text-sm font-bold text-slate-950"><Phone size={18} />Choose Hotel</a>
+        <a href="/contact" className="inline-flex min-h-12 items-center justify-center gap-2 rounded-full bg-green-600 text-sm font-bold text-white"><MessageCircle size={18} />Check Availability</a>
       </div>
     </main>
   );

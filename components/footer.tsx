@@ -5,7 +5,7 @@ export default function Footer() {
   const year = new Date().getFullYear();
 
   return (
-    <footer className="bg-slate-950 text-white">
+    <footer className="bg-[#10263c] text-white">
       <div className="container-custom px-4 py-16">
         <div className="grid gap-12 md:grid-cols-2 lg:grid-cols-4">
           <div>
@@ -25,6 +25,7 @@ export default function Footer() {
               <Link href="/offers" className="block hover:text-amber-400">Corporate & Group Stays</Link>
               <Link href="/blog" className="block hover:text-amber-400">Hyderabad Stay Guides</Link>
               <Link href="/contact" className="block hover:text-amber-400">Contact Hotels</Link>
+              <Link href="/saket-banquet-hall" className="block hover:text-amber-400">Saket Banquet Hall in Chandanagar</Link>
             </div>
           </div>
 
@@ -55,12 +56,10 @@ export default function Footer() {
               Call or WhatsApp your preferred hotel to check available rooms, current rates and booking details directly with the property team.
             </p>
             <a
-              href="https://wa.me/919550776161?text=Hi%20I%20would%20like%20to%20book%20a%20room%20at%20Supraja%20Hotels"
-              target="_blank"
-              rel="noopener noreferrer"
+              href="/contact"
               className="mt-5 inline-block rounded-full bg-green-600 px-5 py-3 text-sm font-semibold text-white transition hover:bg-green-700"
             >
-              Check on WhatsApp
+              Choose a Hotel & Enquire
             </a>
             <NewsletterSubscribe />
             <p className="mt-5 text-sm text-slate-400">Hyderabad, Telangana, India</p>

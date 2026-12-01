@@ -4,6 +4,7 @@ import { Phone, MessageCircle } from "lucide-react";
 import { usePathname } from "next/navigation";
 
 const hotelCtaData = [
+  { slug: "saket-banquet-hall", name: "Saket Banquet Hall", phone: "9346316161" },
   {
     slug: "supraja-cyber-view",
     name: "Hotel Supraja Cyber View",
@@ -28,9 +29,9 @@ export default function FloatingCTA() {
     pathname.includes(hotel.slug),
   );
 
-  const phone = currentHotel?.phone || "9550776161";
+  const phone = currentHotel?.phone;
   const message = currentHotel
-    ? `Hi, I would like to check room availability at ${currentHotel.name}.`
+    ? `Hi, I would like to check ${currentHotel.slug === "saket-banquet-hall" ? "event date" : "room"} availability at ${currentHotel.name}.`
     : "Hi, I would like to check room availability at Supraja Hotels.";
 
   const whatsappUrl = `https://wa.me/91${phone}?text=${encodeURIComponent(
@@ -40,12 +41,12 @@ export default function FloatingCTA() {
   return (
     <div className="fixed bottom-5 right-5 z-[9999] hidden flex-col gap-3 md:flex">
       <a
-        href={whatsappUrl}
-        target="_blank"
+        href={currentHotel ? whatsappUrl : "/contact"}
+        target={currentHotel ? "_blank" : undefined}
         rel="noopener noreferrer"
         aria-label={
           currentHotel
-            ? `Check room availability at ${currentHotel.name} on WhatsApp`
+            ? `Check availability at ${currentHotel.name} on WhatsApp`
             : "Check Supraja Hotels room availability on WhatsApp"
         }
         className="flex h-14 w-14 items-center justify-center rounded-full bg-green-600 text-white shadow-lg transition hover:scale-105 hover:bg-green-700 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-green-700"
@@ -54,9 +55,9 @@ export default function FloatingCTA() {
       </a>
 
       <a
-        href={`tel:+91${phone}`}
+        href={currentHotel ? `tel:+91${phone}` : "/contact"}
         aria-label={
-          currentHotel ? `Call ${currentHotel.name}` : "Call Supraja Hotels"
+          currentHotel ? `Call ${currentHotel.name}` : "Choose a hotel to call"
         }
         className="flex h-14 w-14 items-center justify-center rounded-full bg-blue-700 text-white shadow-lg transition hover:scale-105 hover:bg-blue-800 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-800"
       >
