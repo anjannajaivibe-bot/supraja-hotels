@@ -162,43 +162,38 @@ export default async function HotelPage({ params }: Props) {
       <FAQSchema faqs={hotel.seo?.faqs?.map((f) => ({ question: f.question, answer: f.answer })) || []} />
 
       <main className="bg-white pb-20 text-slate-900 md:pb-0">
-        <section className="relative isolate flex min-h-[580px] items-end overflow-hidden bg-slate-950 text-white md:min-h-[640px] md:items-center lg:min-h-[680px]">
-          <SmartImage src={hotel.images.hero} alt={hotel.seo.featuredImageAlt} fill isHero className="object-cover" sizes="100vw" />
-          {hotelHeroVideos[hotel.slug] ? (
-            <DeferredHeroVideo src={hotelHeroVideos[hotel.slug]} />
-          ) : null}
-          <div className="absolute inset-0 bg-gradient-to-r from-slate-950/92 via-slate-950/62 to-slate-950/12" />
-          <div className="absolute inset-0 bg-gradient-to-t from-slate-950/78 via-transparent to-slate-950/12" />
-          <div className="container-custom relative z-10 w-full px-5 pb-12 pt-28 sm:px-6 md:py-20">
+        <section className="bg-[#f8f5ef] text-[#10263c]"><div className="container-custom grid items-center gap-8 py-10 lg:grid-cols-2 lg:gap-12 lg:py-16">
             <div className="max-w-[760px]">
-              <p className="flex items-center gap-2 text-xs font-bold uppercase tracking-[0.22em] text-amber-300 sm:text-sm"><MapPin size={16} />{copy?.eyebrow || hotel.location}</p>
-              <h1 className="mt-4 text-4xl font-semibold leading-[1.05] tracking-tight sm:text-5xl md:text-[3.6rem] lg:text-[4rem]">{copy?.heading || hotel.name}</h1>
-              <p className="mt-5 max-w-2xl text-base leading-7 text-white/90 md:text-lg md:leading-8">{copy?.intro || hotel.description}</p>
-              <div className="mt-6 flex flex-wrap gap-2.5 text-sm font-semibold text-white/95">
+              <p className="flex items-center gap-2 text-xs font-bold uppercase tracking-[0.22em] text-[#85652f] sm:text-sm"><MapPin size={16} />{copy?.eyebrow || hotel.location}</p>
+              <h1 className="mt-4 text-4xl font-medium leading-[1.05] tracking-tight sm:text-5xl md:text-[3.6rem] lg:text-[4rem] font-serif text-balance">{copy?.heading || hotel.name}</h1>
+              <p className="mt-5 max-w-2xl text-base leading-7 text-slate-700 md:text-lg md:leading-8">{copy?.intro || hotel.description}</p>
+              <div className="mt-6 flex flex-wrap gap-2.5 text-sm font-semibold text-slate-700">
                 {(copy?.highlights || ["Comfortable Rooms", "Convenient Location", "Parking Available"]).map((x) => (
-                  <span key={x} className="flex items-center gap-2 rounded-full border border-white/20 bg-black/20 px-3.5 py-2 backdrop-blur-sm"><CheckCircle2 size={16} className="text-amber-300" />{x}</span>
+                  <span key={x} className="flex items-center gap-2 rounded-full border border-[#d8cdb9] bg-white px-3.5 py-2 backdrop-blur-sm"><CheckCircle2 size={16} className="text-[#85652f]" />{x}</span>
                 ))}
               </div>
               <div className="mt-7 flex flex-col gap-3 sm:flex-row">
-                <a href={whatsapp} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-12 items-center justify-center gap-2 rounded-full bg-green-600 px-7 text-sm font-bold text-white shadow-xl transition hover:bg-green-700"><MessageCircle size={18} />Check Availability</a>
-                <a href={`tel:+91${hotel.phone}`} className="inline-flex min-h-12 items-center justify-center gap-2 rounded-full bg-white px-7 text-sm font-bold text-slate-950 transition hover:bg-slate-100"><Phone size={18} />Call Hotel</a>
+                <a href={whatsapp} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-12 items-center justify-center gap-2 rounded-md bg-green-600 px-7 text-sm font-bold text-white shadow-xl transition hover:bg-green-700"><MessageCircle size={18} />Check Availability</a>
+                <a href={`tel:+91${hotel.phone}`} className="inline-flex min-h-12 items-center justify-center gap-2 rounded-md border border-[#10263c] bg-white px-7 text-sm font-semibold text-[#10263c] transition hover:bg-slate-100"><Phone size={18} />Call Hotel</a>
                 {hotel.googleBusinessUrl ? (
-                  <a href={hotel.googleBusinessUrl} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-12 items-center justify-center gap-2 rounded-full border border-white/35 bg-black/25 px-6 text-sm font-bold text-white backdrop-blur-sm transition hover:bg-black/40"><Navigation size={17} />Directions</a>
+                  <a href={hotel.googleBusinessUrl} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-12 items-center justify-center gap-2 rounded-md border border-[#d8cdb9] bg-white px-6 text-sm font-bold text-[#10263c] backdrop-blur-sm transition hover:bg-[#f8f5ef]"><Navigation size={17} />Directions</a>
                 ) : null}
               </div>
             </div>
-          </div>
+          <div className="relative aspect-[5/4] overflow-hidden rounded-sm bg-[#e8e0d2]"><SmartImage src={hotel.images.gallery[0] || hotel.images.hero} alt={`Guest room at ${hotel.name} in ${hotel.location}`} fill isHero className="object-cover" sizes="(max-width: 1023px) 100vw, 50vw" />{hotelHeroVideos[hotel.slug] ? (
+            <DeferredHeroVideo src={hotelHeroVideos[hotel.slug]} />
+          ) : null}</div></div>
         </section>
 
-        <section className="bg-[#f7f5f1] px-4 py-16 lg:py-24">
+        <section className="bg-[#f8f5ef] px-4 py-10 lg:py-16">
           <div className="container-custom"><HotelGallery hotelName={hotel.name} hero={hotel.images.hero} gallery={hotel.images.gallery} /></div>
         </section>
 
-        <section className="bg-white px-4 py-16 lg:py-24">
+        <section className="bg-white px-4 py-10 lg:py-16">
           <div className="container-custom grid gap-12 lg:grid-cols-[1fr_360px]">
             <div>
-              <p className="text-sm font-bold uppercase tracking-[0.22em] text-amber-700">About This Hotel</p>
-              <h2 className="mt-3 text-3xl font-bold tracking-tight text-slate-950 md:text-5xl">{hotel.seo.focusKeyword}</h2>
+              <p className="text-sm font-bold uppercase tracking-[0.22em] text-[#85652f]">About This Hotel</p>
+              <h2 className="mt-3 text-3xl font-medium tracking-tight text-slate-950 md:text-5xl font-serif text-balance">{hotel.seo.focusKeyword}</h2>
               <p className="mt-6 max-w-3xl leading-8 text-slate-600">{copy?.overview}</p>
               <p className="mt-4 max-w-3xl leading-8 text-slate-600">
                 If the location fits your plans, contact the hotel directly to check available rooms, the current rate for your dates and any stay-specific requirements.
@@ -212,7 +207,7 @@ export default async function HotelPage({ params }: Props) {
                 ].map((item) => {
                   const Icon = item.icon;
                   return (
-                    <div key={item.title} className="rounded-[1.5rem] bg-[#f7f5f1] p-6">
+                    <div key={item.title} className="rounded-md bg-[#f8f5ef] p-6">
                       <div className="flex h-11 w-11 items-center justify-center rounded-full bg-white text-amber-800 shadow-sm"><Icon size={21} /></div>
                       <h3 className="mt-5 font-bold">{item.title}</h3>
                       <p className="mt-2 text-sm leading-6 text-slate-600">{item.text}</p>
@@ -222,7 +217,7 @@ export default async function HotelPage({ params }: Props) {
               </div>
 
               <div className="mt-14">
-                <h2 className="text-3xl font-bold tracking-tight">Why Choose {hotel.name}?</h2>
+                <h2 className="text-3xl font-medium tracking-tight font-serif text-balance">Why Choose {hotel.name}?</h2>
                 <p className="mt-5 leading-8 text-slate-600">{copy?.why}</p>
                 <div className="mt-7 grid gap-3 sm:grid-cols-2">
                   {[
@@ -239,7 +234,7 @@ export default async function HotelPage({ params }: Props) {
               </div>
             </div>
 
-            <aside className="h-fit rounded-[1.75rem] bg-slate-950 p-7 text-white shadow-xl lg:sticky lg:top-28">
+            <aside className="h-fit rounded-md bg-[#10263c] p-7 text-white shadow-xl lg:sticky lg:top-28">
               <p className="text-xs font-bold uppercase tracking-[0.2em] text-amber-300">Book Direct</p>
               <h3 className="mt-3 text-2xl font-bold">Check Rooms at {hotel.name}</h3>
               <p className="mt-3 leading-7 text-slate-300">Speak directly with the property team for available rooms, current rates and booking details.</p>
@@ -249,25 +244,25 @@ export default async function HotelPage({ params }: Props) {
                 <p className="mt-4 text-xs uppercase tracking-wider text-slate-400">Location</p>
                 <p className="mt-1 text-sm leading-6">{hotel.location}</p>
               </div>
-              <a href={whatsapp} target="_blank" rel="noopener noreferrer" className="mt-6 flex min-h-12 items-center justify-center gap-2 rounded-full bg-green-600 px-5 text-sm font-bold"><MessageCircle size={17} />WhatsApp Hotel</a>
-              <a href={`tel:+91${hotel.phone}`} className="mt-3 flex min-h-12 items-center justify-center gap-2 rounded-full bg-white px-5 text-sm font-bold text-slate-950"><Phone size={17} />Call Hotel</a>
+              <a href={whatsapp} target="_blank" rel="noopener noreferrer" className="mt-6 flex min-h-12 items-center justify-center gap-2 rounded-md bg-green-600 px-5 text-sm font-bold"><MessageCircle size={17} />WhatsApp Hotel</a>
+              <a href={`tel:+91${hotel.phone}`} className="mt-3 flex min-h-12 items-center justify-center gap-2 rounded-md bg-white px-5 text-sm font-bold text-slate-950"><Phone size={17} />Call Hotel</a>
             </aside>
           </div>
         </section>
 
-        <section className="bg-[#f7f5f1] px-4 py-16 lg:py-24">
+        <section className="bg-[#f8f5ef] px-4 py-10 lg:py-16">
           <div className="container-custom grid gap-12 lg:grid-cols-2">
             <div>
-              <p className="text-sm font-bold uppercase tracking-[0.22em] text-amber-700">Location</p>
-              <h2 className="mt-3 text-3xl font-bold tracking-tight md:text-4xl">Hotel Near Key Locations in {hotel.area}</h2>
+              <p className="text-sm font-bold uppercase tracking-[0.22em] text-[#85652f]">Location</p>
+              <h2 className="mt-3 text-3xl font-medium tracking-tight md:text-4xl font-serif text-balance">Hotel Near Key Locations in {hotel.area}</h2>
               <p className="mt-5 leading-8 text-slate-600">{copy?.nearbyIntro}</p>
               <div className="mt-7 flex flex-wrap gap-3">
                 {hotel.seo.nearbyLandmarks.map((x) => <span key={x} className="rounded-full bg-white px-4 py-2 text-sm font-semibold text-slate-700 shadow-sm">{x}</span>)}
               </div>
             </div>
             <div>
-              <p className="text-sm font-bold uppercase tracking-[0.22em] text-amber-700">At the Hotel</p>
-              <h2 className="mt-3 text-3xl font-bold tracking-tight md:text-4xl">Amenities at {hotel.name}</h2>
+              <p className="text-sm font-bold uppercase tracking-[0.22em] text-[#85652f]">At the Hotel</p>
+              <h2 className="mt-3 text-3xl font-medium tracking-tight md:text-4xl font-serif text-balance">Amenities at {hotel.name}</h2>
               <div className="mt-7 grid gap-3 sm:grid-cols-2">
                 {hotel.amenities.map((a) => {
                   const d = amenities.find((i) => i.title === a);
@@ -283,11 +278,11 @@ export default async function HotelPage({ params }: Props) {
           </div>
         </section>
 
-        <section className="bg-white px-4 py-16 lg:py-24">
+        <section className="bg-white px-4 py-10 lg:py-16">
           <div className="container-custom grid gap-10 lg:grid-cols-[1fr_.7fr]">
             <div>
-              <p className="text-sm font-bold uppercase tracking-[0.22em] text-amber-700">Good to Know</p>
-              <h2 className="mt-3 text-3xl font-bold tracking-tight md:text-4xl">Frequently Asked Questions</h2>
+              <p className="text-sm font-bold uppercase tracking-[0.22em] text-[#85652f]">Good to Know</p>
+              <h2 className="mt-3 text-3xl font-medium tracking-tight md:text-4xl font-serif text-balance">Frequently Asked Questions</h2>
               <div className="mt-8 divide-y divide-slate-200 border-y border-slate-200">
                 {hotel.seo.faqs.map((f) => (
                   <div key={f.question} className="py-6">
@@ -297,7 +292,7 @@ export default async function HotelPage({ params }: Props) {
                 ))}
               </div>
             </div>
-            <div className="rounded-[1.75rem] bg-[#f7f5f1] p-7">
+            <div className="rounded-md bg-[#f8f5ef] p-7">
               <ShieldCheck className="text-amber-800" size={28} />
               <h3 className="mt-4 text-xl font-bold">Plan Your Stay</h3>
               <p className="mt-3 leading-7 text-slate-600">Compare Supraja Hotels, view more property photos or read local Hyderabad stay guides to find the location that suits your visit.</p>
@@ -316,23 +311,23 @@ export default async function HotelPage({ params }: Props) {
 
         {hotel.mapEmbed ? <HotelMap title={hotel.name} embedUrl={hotel.mapEmbed} /> : null}
 
-        <section className="bg-slate-950 px-4 py-16 text-white">
+        <section className="bg-[#10263c] px-4 py-16 text-white">
           <div className="container-custom flex flex-col justify-between gap-7 md:flex-row md:items-center">
             <div>
               <p className="text-sm font-bold uppercase tracking-[0.2em] text-amber-300">Ready to Stay?</p>
-              <h2 className="mt-2 text-3xl font-bold">Check Availability at {hotel.name}</h2>
+              <h2 className="mt-2 text-3xl font-medium font-serif text-balance">Check Availability at {hotel.name}</h2>
               <p className="mt-3 max-w-2xl text-slate-300">{copy?.final}</p>
             </div>
             <div className="flex flex-col gap-3 sm:flex-row">
-              <a href={`tel:+91${hotel.phone}`} className="inline-flex min-h-12 items-center justify-center gap-2 rounded-full bg-white px-7 text-sm font-bold text-slate-950"><Phone size={17} />Call Hotel</a>
-              <a href={whatsapp} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-12 items-center justify-center gap-2 rounded-full bg-green-600 px-7 text-sm font-bold"><MessageCircle size={17} />WhatsApp</a>
+              <a href={`tel:+91${hotel.phone}`} className="inline-flex min-h-12 items-center justify-center gap-2 rounded-md bg-white px-7 text-sm font-bold text-slate-950"><Phone size={17} />Call Hotel</a>
+              <a href={whatsapp} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-12 items-center justify-center gap-2 rounded-md bg-green-600 px-7 text-sm font-bold"><MessageCircle size={17} />WhatsApp</a>
             </div>
           </div>
         </section>
 
-        <div className="fixed inset-x-0 bottom-0 z-50 grid grid-cols-2 border-t border-slate-200 bg-white p-2 shadow-[0_-8px_30px_rgba(15,23,42,0.14)] md:hidden">
-          <a href={`tel:+91${hotel.phone}`} className="inline-flex min-h-12 items-center justify-center gap-2 rounded-full text-sm font-bold text-slate-950"><Phone size={18} />Call Hotel</a>
-          <a href={whatsapp} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-12 items-center justify-center gap-2 rounded-full bg-green-600 text-sm font-bold text-white"><MessageCircle size={18} />Check Availability</a>
+        <div className="fixed inset-x-0 bottom-0 z-50 grid grid-cols-2 border-t border-slate-200 bg-white p-2 shadow-sm md:hidden">
+          <a href={`tel:+91${hotel.phone}`} className="inline-flex min-h-12 items-center justify-center gap-2 rounded-md text-sm font-bold text-slate-950"><Phone size={18} />Call Hotel</a>
+          <a href={whatsapp} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-12 items-center justify-center gap-2 rounded-md bg-green-600 text-sm font-bold text-white"><MessageCircle size={18} />Check Availability</a>
         </div>
       </main>
     </>

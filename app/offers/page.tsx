@@ -92,25 +92,15 @@ const directSteps = [
 export default function OffersPage() {
   return (
     <main className="bg-white pb-20 text-slate-900 md:pb-0">
-      <section className="relative isolate overflow-hidden bg-slate-950 text-white">
-        <SmartImage
-          src={hotels[0].images.hero}
-          alt="Supraja Direct Advantage offers at Supraja Hotels Hyderabad"
-          fill
-          isHero
-          className="object-cover opacity-65"
-          sizes="100vw"
-        />
-        <div className="absolute inset-0 bg-gradient-to-r from-slate-950/95 via-slate-950/72 to-slate-950/35" />
-        <div className="container-custom relative z-10 px-5 py-20 lg:py-24">
+      <section className="bg-[#f8f5ef] text-[#10263c]"><div className="container-custom grid items-center gap-8 py-10 lg:grid-cols-2 lg:gap-12 lg:py-16">
           <div className="max-w-4xl">
-            <p className="text-sm font-bold uppercase tracking-[0.24em] text-amber-300">
+            <p className="text-sm font-bold uppercase tracking-[0.24em] text-[#85652f]">
               Supraja Direct Advantage
             </p>
-            <h1 className="mt-4 text-4xl font-bold leading-[1.05] tracking-tight md:text-6xl">
+            <h1 className="mt-4 text-4xl font-medium leading-[1.05] tracking-tight md:text-6xl font-serif text-balance">
               More Ways to Stay and Book Directly
             </h1>
-            <p className="mt-6 max-w-3xl text-lg leading-8 text-slate-200">
+            <p className="mt-6 max-w-3xl text-lg leading-8 text-slate-700">
               Explore direct booking, corporate, long-stay, group, day-use and event stay options across our Madhapur and Chandanagar hotels. Share your requirement and we will help you identify the most suitable current option.
             </p>
             <div className="mt-8 flex flex-wrap gap-x-6 gap-y-3 text-sm text-white">
@@ -122,7 +112,7 @@ export default function OffersPage() {
                 "Day-use enquiries",
               ].map((x) => (
                 <span key={x} className="flex items-center gap-2">
-                  <CheckCircle2 size={17} className="text-amber-300" />
+                  <CheckCircle2 size={17} className="text-[#85652f]" />
                   {x}
                 </span>
               ))}
@@ -132,33 +122,40 @@ export default function OffersPage() {
                 href="https://wa.me/919550776161?text=Hi%20I%20would%20like%20to%20check%20Supraja%20Direct%20Advantage%20offers%20and%20room%20availability."
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex min-h-12 items-center justify-center gap-2 rounded-full bg-green-700 px-7 text-sm font-bold text-white transition hover:bg-green-800"
+                className="inline-flex min-h-12 items-center justify-center gap-2 rounded-md bg-green-700 px-7 text-sm font-bold text-white transition hover:bg-green-800"
               >
                 <MessageCircle size={18} />
                 Check Direct Options
               </a>
               <a
                 href="tel:+919550776161"
-                className="inline-flex min-h-12 items-center justify-center gap-2 rounded-full bg-white px-7 text-sm font-bold text-slate-950 transition hover:bg-slate-100"
+                className="inline-flex min-h-12 items-center justify-center gap-2 rounded-md border border-[#10263c] bg-white px-7 text-sm font-semibold text-[#10263c] transition hover:bg-slate-100"
               >
                 <Phone size={18} />
                 Call Supraja Hotels
               </a>
             </div>
-            <p className="mt-5 max-w-3xl text-xs leading-6 text-slate-300">
+            <p className="mt-5 max-w-3xl text-xs leading-6 text-slate-700">
               Rates, inclusions, eligibility and availability can vary by property and stay dates. Final booking details are confirmed directly by the hotel.
             </p>
           </div>
-        </div>
+        <div className="relative aspect-[5/4] overflow-hidden rounded-sm bg-[#e8e0d2]"><SmartImage
+          src={hotels[0].images.gallery[3] || hotels[0].images.hero}
+          alt="Reception at Hotel Supraja Cyber View in Madhapur Hyderabad"
+          fill
+          isHero
+          className="object-cover"
+          sizes="(max-width: 1023px) 100vw, 50vw"
+        /></div></div>
       </section>
 
-      <section className="bg-[#f7f5f1] px-4 py-16 lg:py-24">
+      <section className="bg-[#f8f5ef] px-4 py-10 lg:py-16">
         <div className="container-custom">
           <div className="max-w-5xl">
             <p className="text-sm font-bold uppercase tracking-[0.22em] text-amber-800">
               Direct Stay Options
             </p>
-            <h2 className="mt-3 text-3xl font-bold tracking-tight md:text-5xl">
+            <h2 className="mt-3 text-3xl font-medium tracking-tight md:text-5xl font-serif text-balance">
               Choose the Advantage That Fits Your Stay
             </h2>
             <p className="mt-5 max-w-3xl leading-8 text-slate-700">
@@ -175,7 +172,7 @@ export default function OffersPage() {
               return (
                 <article
                   key={item.title}
-                  className="overflow-hidden rounded-[1.75rem] bg-white shadow-[0_16px_45px_rgba(15,23,42,0.08)]"
+                  className="overflow-hidden rounded-md bg-white shadow-sm"
                 >
                   <div className="relative h-52">
                     <SmartImage
@@ -200,7 +197,7 @@ export default function OffersPage() {
                       href={whatsapp}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="mt-6 inline-flex min-h-11 w-full items-center justify-center gap-2 rounded-full bg-green-700 px-5 text-sm font-bold text-white transition hover:bg-green-800"
+                      className="mt-6 inline-flex min-h-11 w-full items-center justify-center gap-2 rounded-md bg-green-700 px-5 text-sm font-bold text-white transition hover:bg-green-800"
                     >
                       <MessageCircle size={17} />
                       Enquire on WhatsApp
@@ -213,13 +210,13 @@ export default function OffersPage() {
         </div>
       </section>
 
-      <section className="bg-white px-4 py-16 lg:py-24">
+      <section className="bg-white px-4 py-10 lg:py-16">
         <div className="container-custom grid gap-10 lg:grid-cols-[0.9fr_1.1fr] lg:items-center">
           <div>
             <p className="text-sm font-bold uppercase tracking-[0.22em] text-amber-800">
               How It Works
             </p>
-            <h2 className="mt-3 text-3xl font-bold tracking-tight md:text-5xl">
+            <h2 className="mt-3 text-3xl font-medium tracking-tight md:text-5xl font-serif text-balance">
               A Simpler Way to Book Direct
             </h2>
             <p className="mt-5 max-w-2xl leading-8 text-slate-700">
@@ -229,8 +226,8 @@ export default function OffersPage() {
 
           <div className="space-y-4">
             {directSteps.map((step, index) => (
-              <div key={step} className="flex gap-4 rounded-[1.5rem] border border-slate-200 p-5">
-                <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-slate-950 text-sm font-bold text-white">
+              <div key={step} className="flex gap-4 rounded-md border border-slate-200 p-5">
+                <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-[#10263c] text-sm font-bold text-white">
                   {index + 1}
                 </div>
                 <p className="pt-1 leading-7 text-slate-700">{step}</p>
@@ -240,13 +237,13 @@ export default function OffersPage() {
         </div>
       </section>
 
-      <section className="bg-slate-950 px-4 py-16 text-white">
+      <section className="bg-[#10263c] px-4 py-16 text-white">
         <div className="container-custom">
           <div className="max-w-4xl">
             <p className="text-sm font-bold uppercase tracking-[0.22em] text-amber-300">
               Corporate & Extended Stay Desk
             </p>
-            <h2 className="mt-3 text-3xl font-bold tracking-tight md:text-5xl">
+            <h2 className="mt-3 text-3xl font-medium tracking-tight md:text-5xl font-serif text-balance">
               Regular Company Requirement or Longer Stay?
             </h2>
             <p className="mt-5 max-w-3xl leading-8 text-slate-300">
@@ -257,14 +254,14 @@ export default function OffersPage() {
                 href="https://wa.me/919550776161?text=Hi%20I%20would%20like%20to%20discuss%20a%20corporate%20or%20extended%20stay%20requirement%20with%20Supraja%20Hotels."
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex min-h-12 items-center justify-center gap-2 rounded-full bg-green-700 px-7 text-sm font-bold text-white transition hover:bg-green-800"
+                className="inline-flex min-h-12 items-center justify-center gap-2 rounded-md bg-green-700 px-7 text-sm font-bold text-white transition hover:bg-green-800"
               >
                 <BriefcaseBusiness size={18} />
                 Discuss Requirement
               </a>
               <Link
                 href="/hotels"
-                className="inline-flex min-h-12 items-center justify-center rounded-full border border-white/30 px-7 text-sm font-bold text-white transition hover:bg-white hover:text-slate-950"
+                className="inline-flex min-h-12 items-center justify-center rounded-md border border-white/30 px-7 text-sm font-bold text-white transition hover:bg-white hover:text-slate-950"
               >
                 Compare Our Hotels
               </Link>
@@ -273,13 +270,13 @@ export default function OffersPage() {
         </div>
       </section>
 
-      <section className="bg-[#f7f5f1] px-4 py-16 lg:py-24">
+      <section className="bg-[#f8f5ef] px-4 py-10 lg:py-16">
         <div className="container-custom">
           <div className="max-w-5xl">
             <p className="text-sm font-bold uppercase tracking-[0.22em] text-amber-800">
               Choose a Property
             </p>
-            <h2 className="mt-3 text-3xl font-bold tracking-tight md:text-5xl">
+            <h2 className="mt-3 text-3xl font-medium tracking-tight md:text-5xl font-serif text-balance">
               Pick the Hotel Closest to Your Work, Event or Family Visit
             </h2>
             <p className="mt-4 max-w-3xl leading-8 text-slate-700">
@@ -289,7 +286,7 @@ export default function OffersPage() {
 
           <div className="mt-10 grid gap-6 lg:grid-cols-3">
             {hotels.map((h) => (
-              <article key={h.slug} className="overflow-hidden rounded-[1.75rem] bg-white shadow-sm">
+              <article key={h.slug} className="overflow-hidden rounded-md bg-white shadow-sm">
                 <div className="relative h-60">
                   <SmartImage
                     src={h.images.hero}
@@ -305,7 +302,7 @@ export default function OffersPage() {
                   <div className="mt-5 grid grid-cols-2 gap-2">
                     <a
                       href={`tel:+91${h.phone}`}
-                      className="inline-flex min-h-11 items-center justify-center gap-2 rounded-full border border-slate-300 text-sm font-bold text-slate-900 transition hover:border-blue-800 hover:text-blue-800"
+                      className="inline-flex min-h-11 items-center justify-center gap-2 rounded-md border border-slate-300 text-sm font-bold text-slate-900 transition hover:border-blue-800 hover:text-blue-800"
                     >
                       <Phone size={16} />
                       Call
@@ -316,7 +313,7 @@ export default function OffersPage() {
                       )}`}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="inline-flex min-h-11 items-center justify-center gap-2 rounded-full bg-green-700 text-sm font-bold text-white transition hover:bg-green-800"
+                      className="inline-flex min-h-11 items-center justify-center gap-2 rounded-md bg-green-700 text-sm font-bold text-white transition hover:bg-green-800"
                     >
                       <MessageCircle size={16} />
                       WhatsApp
@@ -337,13 +334,13 @@ export default function OffersPage() {
 
       <section className="bg-white px-4 py-16">
         <div className="container-custom">
-          <div className="rounded-[2rem] bg-slate-950 p-8 text-white md:p-10">
+          <div className="rounded-md bg-[#10263c] p-8 text-white md:p-10">
             <div className="flex flex-col justify-between gap-7 md:flex-row md:items-center">
               <div>
                 <p className="text-sm font-bold uppercase tracking-[0.2em] text-amber-300">
                   Ready to Check?
                 </p>
-                <h2 className="mt-2 text-3xl font-bold">Share Your Dates and Stay Requirement</h2>
+                <h2 className="mt-2 text-3xl font-medium font-serif text-balance">Share Your Dates and Stay Requirement</h2>
                 <p className="mt-3 max-w-2xl leading-7 text-slate-300">
                   We will help you identify the relevant hotel and current direct booking option.
                 </p>
@@ -352,7 +349,7 @@ export default function OffersPage() {
                 href="https://wa.me/919550776161?text=Hi%20I%20would%20like%20to%20check%20Supraja%20Direct%20Advantage%20options."
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex min-h-12 items-center justify-center gap-2 rounded-full bg-green-700 px-7 text-sm font-bold text-white transition hover:bg-green-800"
+                className="inline-flex min-h-12 items-center justify-center gap-2 rounded-md bg-green-700 px-7 text-sm font-bold text-white transition hover:bg-green-800"
               >
                 <MessageCircle size={17} />
                 WhatsApp Supraja Hotels
@@ -362,7 +359,7 @@ export default function OffersPage() {
         </div>
       </section>
 
-      <div className="fixed inset-x-0 bottom-0 z-50 grid grid-cols-2 border-t border-slate-200 bg-white p-2 shadow-[0_-8px_30px_rgba(15,23,42,.14)] md:hidden">
+      <div className="fixed inset-x-0 bottom-0 z-50 grid grid-cols-2 border-t border-slate-200 bg-white p-2 shadow-sm md:hidden">
         <a
           href="tel:+919550776161"
           className="inline-flex min-h-12 items-center justify-center gap-2 text-sm font-bold text-slate-950"
@@ -374,7 +371,7 @@ export default function OffersPage() {
           href="https://wa.me/919550776161?text=Hi%20I%20would%20like%20to%20check%20Supraja%20Direct%20Advantage%20offers."
           target="_blank"
           rel="noopener noreferrer"
-          className="inline-flex min-h-12 items-center justify-center gap-2 rounded-full bg-green-700 text-sm font-bold text-white"
+          className="inline-flex min-h-12 items-center justify-center gap-2 rounded-md bg-green-700 text-sm font-bold text-white"
         >
           <MessageCircle size={18} />
           WhatsApp

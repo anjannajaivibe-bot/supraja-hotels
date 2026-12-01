@@ -9,8 +9,8 @@ export const metadata: Metadata = {
 
 export default function TermsPage() {
   return (
-    <main className="container-custom px-4 py-16 lg:py-20">
-      <h1 className="text-4xl font-semibold">
+    <main className="container-custom max-w-3xl px-4 py-10 lg:py-16">
+      <h1 className="text-4xl font-medium font-serif text-balance">
         Terms and Conditions
       </h1>
 

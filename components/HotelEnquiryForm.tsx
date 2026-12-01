@@ -57,8 +57,8 @@ export default function HotelEnquiryForm() {
   const inputClass = "mt-2 w-full rounded-xl border border-slate-300 bg-white px-4 py-3 text-slate-950 outline-none focus:border-blue-700 focus:ring-2 focus:ring-blue-100";
 
   return (
-    <form onSubmit={sendToWhatsApp} className="rounded-[1.75rem] border border-slate-200 bg-white p-6 shadow-sm md:p-8">
-      <div className="flex items-center gap-3"><CalendarDays className="text-blue-800" /><h3 className="text-2xl font-bold">Request rooms or event availability</h3></div>
+    <form onSubmit={sendToWhatsApp} className="rounded-md border border-slate-200 bg-white p-6 shadow-sm md:p-8">
+      <div className="flex items-center gap-3"><CalendarDays className="text-blue-800" /><h3 className="font-serif text-2xl font-medium">Request rooms or event availability</h3></div>
       <p className="mt-3 text-sm leading-6 text-slate-600">Choose a property and send your requirement directly to its WhatsApp number.</p>
       <div className="mt-6 grid gap-4 sm:grid-cols-2">
         <label className="text-sm font-semibold">Name *<input name="name" required minLength={2} className={inputClass} /></label>

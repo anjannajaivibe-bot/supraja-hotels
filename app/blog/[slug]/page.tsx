@@ -147,16 +147,16 @@ export default async function BlogPostPage({ params }: Props) {
       ))}
 
       <article>
-        <header className="bg-slate-950 px-4 py-16 text-white md:py-20">
+        <header className="bg-[#f8f5ef] px-4 py-12 text-[#10263c] md:py-16">
           <div className="container-custom max-w-5xl">
-            <Link href="/blog" className="inline-flex min-h-11 items-center gap-2 rounded-full border border-white/25 px-4 py-2 text-sm font-semibold text-slate-100 hover:bg-white/10">
+            <Link href="/blog" className="inline-flex min-h-11 items-center gap-2 rounded-md border border-white/25 px-4 py-2 text-sm font-semibold text-slate-100 hover:bg-white/10">
               <ArrowLeft size={17} aria-hidden="true" />
               All hotel guides
             </Link>
             <p className="mt-8 font-semibold uppercase tracking-[0.2em] text-amber-400">{post.category}</p>
-            <h1 className="mt-4 max-w-5xl text-4xl font-semibold leading-tight tracking-tight md:text-6xl">{post.title}</h1>
-            <p className="mt-6 max-w-4xl text-lg leading-8 text-slate-300">{post.excerpt}</p>
-            <div className="mt-7 flex flex-wrap gap-5 text-sm text-slate-300">
+            <h1 className="mt-4 max-w-5xl text-4xl font-medium leading-tight tracking-tight md:text-6xl font-serif text-balance">{post.title}</h1>
+            <p className="mt-6 max-w-4xl text-lg leading-8 text-slate-700">{post.excerpt}</p>
+            <div className="mt-7 flex flex-wrap gap-5 text-sm text-slate-700">
               <span className="inline-flex items-center gap-2">
                 <CalendarDays size={17} aria-hidden="true" />
                 Published{" "}
@@ -168,7 +168,7 @@ export default async function BlogPostPage({ params }: Props) {
         </header>
 
         <div className="container-custom max-w-5xl px-4 py-12 md:py-16">
-          <div className="relative aspect-[16/9] overflow-hidden rounded-3xl bg-slate-100 shadow-xl">
+          <div className="relative aspect-[16/9] overflow-hidden rounded-md bg-slate-100 shadow-xl">
             <Image src={post.image} alt={post.imageAlt} fill priority unoptimized={bypassOptimizer} sizes="(max-width: 1100px) 100vw, 1000px" className="object-cover" />
           </div>
 
@@ -177,8 +177,8 @@ export default async function BlogPostPage({ params }: Props) {
               {post.introduction.map((paragraph) => <p key={paragraph}>{paragraph}</p>)}
             </div>
 
-            <aside className="my-10 rounded-3xl border border-blue-100 bg-blue-50 p-7">
-              <h2 className="text-xl font-bold text-slate-950">Quick recommendation</h2>
+            <aside className="my-10 rounded-md border border-blue-100 bg-blue-50 p-7">
+              <h2 className="text-xl font-medium text-slate-950 font-serif text-balance">Quick recommendation</h2>
               <p className="mt-3 leading-8 text-slate-700">
                 {post.recommendation.text}{" "}
                 <Link href={post.recommendation.href} className="font-semibold text-blue-800 underline decoration-blue-300 underline-offset-4">{post.recommendation.anchor}</Link>.
@@ -214,7 +214,7 @@ export default async function BlogPostPage({ params }: Props) {
 
                   {supportingImage ? (
                     <figure className="mt-9">
-                      <div className="relative aspect-[16/10] overflow-hidden rounded-3xl bg-slate-100">
+                      <div className="relative aspect-[16/10] overflow-hidden rounded-md bg-slate-100">
                         <Image
                           src={supportingImage.src}
                           alt={supportingImage.alt}
@@ -241,7 +241,7 @@ export default async function BlogPostPage({ params }: Props) {
             </div>
 
             <section className="mt-14">
-              <h2 className="text-3xl font-bold text-slate-950">Frequently Asked Questions</h2>
+              <h2 className="text-3xl font-medium text-slate-950 font-serif text-balance">Frequently Asked Questions</h2>
               <div className="mt-6 space-y-4">
                 {post.faqs.map((faq) => (
                   <details key={faq.question} className="group rounded-2xl border border-slate-200 bg-slate-50 p-5">
@@ -256,16 +256,16 @@ export default async function BlogPostPage({ params }: Props) {
           </div>
         </div>
 
-        <section className="bg-slate-950 px-4 py-16 text-white">
+        <section className="bg-[#10263c] px-4 py-16 text-white">
           <div className="container-custom max-w-4xl text-center">
-            <h2 className="text-3xl font-bold md:text-4xl">{post.cta.title}</h2>
+            <h2 className="text-3xl font-medium md:text-4xl font-serif text-balance">{post.cta.title}</h2>
             <p className="mx-auto mt-5 max-w-2xl leading-8 text-slate-300">{post.cta.text}</p>
             <div className="mt-8 flex flex-col justify-center gap-3 sm:flex-row">
-              <a href={`tel:+91${post.cta.phone}`} className="inline-flex min-h-12 items-center justify-center gap-2 rounded-full bg-blue-700 px-7 py-3 font-bold text-white hover:bg-blue-600">
+              <a href={`tel:+91${post.cta.phone}`} className="inline-flex min-h-12 items-center justify-center gap-2 rounded-md bg-blue-700 px-7 py-3 font-bold text-white hover:bg-blue-600">
                 <Phone size={18} aria-hidden="true" />
                 Call {post.cta.phone}
               </a>
-              <a href={`https://wa.me/91${post.cta.phone}?text=${encodeURIComponent(post.cta.whatsappText)}`} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-12 items-center justify-center gap-2 rounded-full bg-green-600 px-7 py-3 font-bold text-white hover:bg-green-500">
+              <a href={`https://wa.me/91${post.cta.phone}?text=${encodeURIComponent(post.cta.whatsappText)}`} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-12 items-center justify-center gap-2 rounded-md bg-green-600 px-7 py-3 font-bold text-white hover:bg-green-500">
                 <MessageCircle size={18} aria-hidden="true" />
                 WhatsApp Booking
               </a>
