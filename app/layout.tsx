@@ -36,7 +36,10 @@ export const metadata: Metadata = {
   category: "Hotel",
   alternates: { canonical: siteUrl },
   icons: {
-    icon: "/favicon.ico",
+    icon: [
+      { url: "/favicon.ico", sizes: "180x180" },
+      { url: "/favicon-swan.png", type: "image/png", sizes: "180x180" },
+    ],
     shortcut: "/favicon.ico",
     apple: "/apple-touch-icon.png",
   },
