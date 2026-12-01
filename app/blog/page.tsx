@@ -22,14 +22,14 @@ export const metadata: Metadata = {
 
 export default function BlogPage() {
   const sortedPosts = [...blogPosts].sort(
-    (a, b) => new Date(`${b.publishedAt}T00:00:00`).getTime() - new Date(`${a.publishedAt}T00:00:00`).getTime(),
+    (a, b) => new Date(`${b.updatedAt}T00:00:00`).getTime() - new Date(`${a.updatedAt}T00:00:00`).getTime(),
   );
 
   return (
     <main className="bg-white text-slate-900">
       <section className="bg-[#f8f5ef] px-4 py-12 text-[#10263c] md:py-16">
         <div className="container-custom">
-          <p className="font-semibold uppercase tracking-[0.22em] text-amber-400">Hyderabad Travel & Hotel Guides</p>
+          <p className="font-semibold uppercase tracking-[0.22em] text-[#85652f]">Hyderabad Travel & Hotel Guides</p>
           <h1 className="mt-4 max-w-4xl text-4xl font-medium tracking-tight md:text-6xl font-serif text-balance">Where to Stay in Hyderabad: Hotel, Area and Local Guides</h1>
           <p className="mt-6 max-w-3xl text-lg leading-8 text-slate-700">
             Plan your stay with practical guides to Madhapur, HITEC City, Chandanagar, Lingampally, BHEL and nearby Hyderabad locations. Compare areas, understand nearby landmarks and choose a hotel closer to your destination.

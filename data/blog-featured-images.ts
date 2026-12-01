@@ -1,7 +1,6 @@
 export const blogFeaturedImages: Record<string, string> = {
   "hotels-near-shilpakala-vedika-hyderabad": "/images/blog/shilpakala-vedika-guide.svg",
   "budget-hotels-in-madhapur-hyderabad": "/images/blog/budget-madhapur-guide.svg",
-  "hotels-near-hitex-hyderabad": "/images/blog/hitex-business-guide.svg",
   "hotels-near-lingampally-railway-station": "/images/blog/lingampally-rail-guide.svg",
   "hotels-near-bhel-hyderabad": "/images/blog/bhel-stay-guide.svg",
   "hotels-near-hitech-city-hyderabad": "/images/blog/hitech-city-guide.svg",

@@ -149,11 +149,11 @@ export default async function BlogPostPage({ params }: Props) {
       <article>
         <header className="bg-[#f8f5ef] px-4 py-12 text-[#10263c] md:py-16">
           <div className="container-custom max-w-5xl">
-            <Link href="/blog" className="inline-flex min-h-11 items-center gap-2 rounded-md border border-white/25 px-4 py-2 text-sm font-semibold text-slate-100 hover:bg-white/10">
+            <Link href="/blog" className="inline-flex min-h-11 items-center gap-2 rounded-md border border-[#d8cdb9] px-4 py-2 text-sm font-semibold text-[#10263c] hover:bg-white">
               <ArrowLeft size={17} aria-hidden="true" />
               All hotel guides
             </Link>
-            <p className="mt-8 font-semibold uppercase tracking-[0.2em] text-amber-400">{post.category}</p>
+            <p className="mt-8 font-semibold uppercase tracking-[0.2em] text-[#85652f]">{post.category}</p>
             <h1 className="mt-4 max-w-5xl text-4xl font-medium leading-tight tracking-tight md:text-6xl font-serif text-balance">{post.title}</h1>
             <p className="mt-6 max-w-4xl text-lg leading-8 text-slate-700">{post.excerpt}</p>
             <div className="mt-7 flex flex-wrap gap-5 text-sm text-slate-700">
@@ -196,7 +196,7 @@ export default async function BlogPostPage({ params }: Props) {
 
               return (
                 <section key={section.heading} className="mt-12">
-                  <Heading className={section.level === 2 ? "text-3xl font-bold leading-tight text-slate-950" : "text-2xl font-bold leading-tight text-slate-950"}>{section.heading}</Heading>
+                  <Heading className={section.level === 2 ? "font-serif text-3xl font-medium leading-tight text-slate-950" : "font-serif text-2xl font-medium leading-tight text-slate-950"}>{section.heading}</Heading>
                   <div className="mt-5 space-y-5 text-lg leading-9 text-slate-700">
                     {section.paragraphs?.map((paragraph) => <p key={paragraph}>{paragraph}</p>)}
                   </div>
@@ -261,6 +261,10 @@ export default async function BlogPostPage({ params }: Props) {
             <h2 className="text-3xl font-medium md:text-4xl font-serif text-balance">{post.cta.title}</h2>
             <p className="mx-auto mt-5 max-w-2xl leading-8 text-slate-300">{post.cta.text}</p>
             <div className="mt-8 flex flex-col justify-center gap-3 sm:flex-row">
+              {post.cta.propertySelection ? (
+                <><Link href="/contact" className="inline-flex min-h-12 items-center justify-center gap-2 rounded-md bg-white px-7 py-3 font-semibold text-[#10263c]">Choose Your Hotel &amp; Enquire</Link><Link href="/hotels" className="inline-flex min-h-12 items-center justify-center gap-2 rounded-md border border-white/40 px-7 py-3 font-semibold text-white">Compare Hotels</Link></>
+              ) : (
+                <>
               <a href={`tel:+91${post.cta.phone}`} className="inline-flex min-h-12 items-center justify-center gap-2 rounded-md bg-blue-700 px-7 py-3 font-bold text-white hover:bg-blue-600">
                 <Phone size={18} aria-hidden="true" />
                 Call {post.cta.phone}
@@ -269,6 +273,8 @@ export default async function BlogPostPage({ params }: Props) {
                 <MessageCircle size={18} aria-hidden="true" />
                 WhatsApp Booking
               </a>
+                </>
+              )}
             </div>
           </div>
         </section>

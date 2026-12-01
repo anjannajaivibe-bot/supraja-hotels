@@ -36,9 +36,10 @@ export type BlogPost = {
   recommendation: { text: string; href: string; anchor: string };
   internalLinks?: { href: string; anchor: string; context: string }[];
   externalLinks: { href: string; anchor: string; context: string }[];
-  cta: { title: string; text: string; phone: string; whatsappText: string };
+  cta: { title: string; text: string; phone: string; whatsappText: string; propertySelection?: boolean };
 };
 
+import { decemberBlogPosts } from "./seo-blog-posts-dec-01";
 import { additionalBlogPosts } from "./more-blog-posts";
 import { seoBlogPostsAug22 } from "./seo-blog-posts-aug-22";
 import { seoBlogPostsAug22B } from "./seo-blog-posts-aug-22-b";
@@ -104,6 +105,7 @@ export const blogPosts: BlogPost[] = [
   ...seoBlogPostsSep06,
   ...seoBlogPostsSep15,
   ...seoBlogPostsSep28,
+  ...decemberBlogPosts,
 ];
 
 export { additionalBlogPosts } from "./more-blog-posts";
