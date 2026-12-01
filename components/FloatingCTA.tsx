@@ -49,7 +49,7 @@ export default function FloatingCTA() {
             ? `Check availability at ${currentHotel.name} on WhatsApp`
             : "Check Supraja Hotels room availability on WhatsApp"
         }
-        className="flex h-14 w-14 items-center justify-center rounded-full bg-green-600 text-white shadow-lg transition hover:scale-105 hover:bg-green-700 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-green-700"
+        className="flex h-14 w-14 items-center justify-center rounded-full bg-green-800 text-white shadow-lg transition hover:scale-105 hover:bg-green-900 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-green-700"
       >
         <MessageCircle size={26} aria-hidden="true" />
       </a>

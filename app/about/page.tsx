@@ -169,7 +169,7 @@ export default function AboutPage() {
           <p className="mx-auto mt-5 max-w-2xl leading-8 text-slate-300">Choose the property nearest to your destination and call or WhatsApp the hotel to check rooms and current rates.</p>
           <div className="mt-8 flex flex-wrap justify-center gap-4">
             <Link href="/hotels" className="rounded-full bg-white px-7 py-3 text-sm font-semibold text-slate-950 transition hover:bg-amber-100">View All Hotels</Link>
-            <Link href="/contact" className="rounded-full bg-green-600 px-7 py-3 text-sm font-semibold text-white transition hover:bg-green-700">Contact Hotels</Link>
+            <Link href="/contact" className="rounded-full bg-green-800 px-7 py-3 text-sm font-semibold text-white transition hover:bg-green-900">Contact Hotels</Link>
             <Link href="/gallery" className="rounded-full border border-white/30 px-7 py-3 text-sm font-semibold text-white transition hover:bg-white/10">View Photos</Link>
           </div>
         </div>

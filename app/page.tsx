@@ -112,7 +112,7 @@ export default function HomePage() {
                   </div>
                   <div className="mt-6 flex flex-wrap gap-3">
                     <a href={`tel:+91${hotel.phone}`} className="inline-flex min-h-11 items-center justify-center gap-2 rounded-md border border-slate-300 px-6 text-sm font-bold text-slate-900 transition hover:border-blue-700 hover:text-blue-700"><Phone size={16} />Call</a>
-                    <a href={`https://wa.me/91${hotel.whatsapp}?text=Hi%20I%20would%20like%20to%20check%20room%20availability%20at%20${encodeURIComponent(hotel.name)}`} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-11 items-center justify-center gap-2 rounded-md bg-green-700 px-6 text-sm font-bold text-white transition hover:bg-green-700"><MessageCircle size={16} />WhatsApp</a>
+                    <a href={`https://wa.me/91${hotel.whatsapp}?text=Hi%20I%20would%20like%20to%20check%20room%20availability%20at%20${encodeURIComponent(hotel.name)}`} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-11 items-center justify-center gap-2 rounded-md bg-green-800 px-6 text-sm font-bold text-white transition hover:bg-green-900"><MessageCircle size={16} />WhatsApp</a>
                   </div>
                   <Link href={`/hotels/${hotel.slug}`} className="mt-4 inline-flex items-center gap-2 text-sm font-bold text-blue-800 hover:underline">View rooms, amenities & location <ArrowRight size={15} /></Link>
                 </div>
@@ -152,7 +152,7 @@ export default function HomePage() {
             <p className="mt-4 leading-8 text-slate-200">Plan family celebrations, meetings and private gatherings at the third-floor event venue inside Hotel Supraja Residency. Guest rooms can be booked separately, subject to availability.</p>
             <div className="mt-6 flex flex-wrap gap-3">
               <Link href="/saket-banquet-hall" className="inline-flex min-h-12 items-center gap-2 rounded-md bg-white px-5 text-sm font-semibold text-[#10263c]">Explore the venue <ArrowRight size={16} /></Link>
-              <a href="https://wa.me/919346316161?text=Hi%2C%20I%20would%20like%20to%20check%20Saket%20Banquet%20Hall%20availability." target="_blank" rel="noopener noreferrer" className="inline-flex min-h-12 items-center gap-2 rounded-md bg-green-700 px-5 text-sm font-semibold text-white"><MessageCircle size={16} />Check Date</a>
+              <a href="https://wa.me/919346316161?text=Hi%2C%20I%20would%20like%20to%20check%20Saket%20Banquet%20Hall%20availability." target="_blank" rel="noopener noreferrer" className="inline-flex min-h-12 items-center gap-2 rounded-md bg-green-800 px-5 text-sm font-semibold text-white"><MessageCircle size={16} />Check Date</a>
             </div>
           </div>
         </div>
@@ -197,7 +197,7 @@ export default function HomePage() {
 
       <div className="fixed inset-x-0 bottom-0 z-50 grid grid-cols-2 border-t border-slate-200 bg-white p-2 shadow-[0_-8px_30px_rgba(15,23,42,0.14)] md:hidden">
         <a href="/#choose-hotel" className="inline-flex min-h-12 items-center justify-center gap-2 rounded-full text-sm font-bold text-slate-950"><Phone size={18} />Choose Hotel</a>
-        <a href="/contact" className="inline-flex min-h-12 items-center justify-center gap-2 rounded-full bg-green-600 text-sm font-bold text-white"><MessageCircle size={18} />Check Availability</a>
+        <a href="/contact" className="inline-flex min-h-12 items-center justify-center gap-2 rounded-full bg-green-800 text-sm font-bold text-white"><MessageCircle size={18} />Check Availability</a>
       </div>
     </main>
   );

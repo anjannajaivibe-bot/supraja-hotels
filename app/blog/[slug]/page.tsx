@@ -265,11 +265,11 @@ export default async function BlogPostPage({ params }: Props) {
                 <><Link href="/contact" className="inline-flex min-h-12 items-center justify-center gap-2 rounded-md bg-white px-7 py-3 font-semibold text-[#10263c]">Choose Your Hotel &amp; Enquire</Link><Link href="/hotels" className="inline-flex min-h-12 items-center justify-center gap-2 rounded-md border border-white/40 px-7 py-3 font-semibold text-white">Compare Hotels</Link></>
               ) : (
                 <>
-              <a href={`tel:+91${post.cta.phone}`} className="inline-flex min-h-12 items-center justify-center gap-2 rounded-md bg-blue-700 px-7 py-3 font-bold text-white hover:bg-blue-600">
+              <a href={`tel:+91${post.cta.phone}`} className="inline-flex min-h-12 items-center justify-center gap-2 rounded-md bg-blue-700 px-7 py-3 font-bold text-white hover:bg-blue-800">
                 <Phone size={18} aria-hidden="true" />
                 Call {post.cta.phone}
               </a>
-              <a href={`https://wa.me/91${post.cta.phone}?text=${encodeURIComponent(post.cta.whatsappText)}`} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-12 items-center justify-center gap-2 rounded-md bg-green-600 px-7 py-3 font-bold text-white hover:bg-green-500">
+              <a href={`https://wa.me/91${post.cta.phone}?text=${encodeURIComponent(post.cta.whatsappText)}`} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-12 items-center justify-center gap-2 rounded-md bg-green-800 px-7 py-3 font-bold text-white hover:bg-green-900">
                 <MessageCircle size={18} aria-hidden="true" />
                 WhatsApp Booking
               </a>

@@ -27,8 +27,8 @@ export default function NewsletterSubscribe() {
   return (
     <form onSubmit={subscribe} className="mt-5">
       <label htmlFor="footer-email" className="sr-only">Email address</label>
-      <div className="flex overflow-hidden rounded-xl border border-slate-700 bg-slate-900 focus-within:border-amber-400">
-        <input id="footer-email" name="email" type="email" required placeholder="Your email address" className="min-w-0 flex-1 bg-transparent px-4 py-3 text-sm text-white outline-none placeholder:text-slate-500" />
+      <div className="flex overflow-hidden rounded-xl border border-slate-400 bg-slate-900 focus-within:border-amber-400 focus-within:ring-2 focus-within:ring-amber-400">
+        <input id="footer-email" name="email" type="email" required placeholder="Your email address" className="min-w-0 flex-1 bg-transparent px-4 py-3 text-sm text-white outline-none placeholder:text-slate-300" />
         <button disabled={status === "loading"} className="bg-amber-400 px-4 text-sm font-bold text-slate-950 hover:bg-amber-300 disabled:opacity-60">{status === "loading" ? "Saving..." : "Subscribe"}</button>
       </div>
       <p aria-live="polite" className={`mt-2 text-xs ${status === "error" ? "text-red-300" : "text-slate-400"}`}>

@@ -213,7 +213,7 @@ export default function Header() {
             target={general ? undefined : "_blank"}
             rel="noopener noreferrer"
             aria-label={general ? "Check hotel availability" : `Contact ${contact.label} on WhatsApp`}
-            className="flex items-center gap-2 rounded-md bg-green-700 px-4 py-2.5 text-sm font-semibold text-white transition hover:bg-green-700"
+            className="flex items-center gap-2 rounded-md bg-green-800 px-4 py-2.5 text-sm font-semibold text-white transition hover:bg-green-900"
           >
             <MessageCircle size={16} />
             {general ? "Check Rooms" : "WhatsApp"}
@@ -342,7 +342,7 @@ export default function Header() {
               rel="noopener noreferrer"
               onClick={closeMenu}
               aria-label={general ? "Check hotel availability" : `Contact ${contact.label} on WhatsApp`}
-              className="flex items-center justify-center gap-2 rounded-full bg-green-600 px-4 py-3 text-sm font-semibold text-white"
+              className="flex items-center justify-center gap-2 rounded-full bg-green-800 px-4 py-3 text-sm font-semibold text-white"
             >
               <MessageCircle size={16} />
               {general ? "Check Rooms" : "WhatsApp"}

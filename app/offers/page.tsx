@@ -103,7 +103,7 @@ export default function OffersPage() {
             <p className="mt-6 max-w-3xl text-lg leading-8 text-slate-700">
               Explore direct booking, corporate, long-stay, group, day-use and event stay options across our Madhapur and Chandanagar hotels. Share your requirement and we will help you identify the most suitable current option.
             </p>
-            <div className="mt-8 flex flex-wrap gap-x-6 gap-y-3 text-sm text-white">
+            <div className="mt-8 flex flex-wrap gap-x-6 gap-y-3 text-sm font-medium text-[#10263c]">
               {[
                 "Direct hotel contact",
                 "Corporate enquiries",
@@ -122,7 +122,7 @@ export default function OffersPage() {
                 href="https://wa.me/919550776161?text=Hi%20I%20would%20like%20to%20check%20Supraja%20Direct%20Advantage%20offers%20and%20room%20availability."
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex min-h-12 items-center justify-center gap-2 rounded-md bg-green-700 px-7 text-sm font-bold text-white transition hover:bg-green-800"
+                className="inline-flex min-h-12 items-center justify-center gap-2 rounded-md bg-green-800 px-7 text-sm font-bold text-white transition hover:bg-green-900"
               >
                 <MessageCircle size={18} />
                 Check Direct Options
@@ -197,7 +197,7 @@ export default function OffersPage() {
                       href={whatsapp}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="mt-6 inline-flex min-h-11 w-full items-center justify-center gap-2 rounded-md bg-green-700 px-5 text-sm font-bold text-white transition hover:bg-green-800"
+                      className="mt-6 inline-flex min-h-11 w-full items-center justify-center gap-2 rounded-md bg-green-800 px-5 text-sm font-bold text-white transition hover:bg-green-900"
                     >
                       <MessageCircle size={17} />
                       Enquire on WhatsApp
@@ -254,7 +254,7 @@ export default function OffersPage() {
                 href="https://wa.me/919550776161?text=Hi%20I%20would%20like%20to%20discuss%20a%20corporate%20or%20extended%20stay%20requirement%20with%20Supraja%20Hotels."
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex min-h-12 items-center justify-center gap-2 rounded-md bg-green-700 px-7 text-sm font-bold text-white transition hover:bg-green-800"
+                className="inline-flex min-h-12 items-center justify-center gap-2 rounded-md bg-green-800 px-7 text-sm font-bold text-white transition hover:bg-green-900"
               >
                 <BriefcaseBusiness size={18} />
                 Discuss Requirement
@@ -313,7 +313,7 @@ export default function OffersPage() {
                       )}`}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="inline-flex min-h-11 items-center justify-center gap-2 rounded-md bg-green-700 text-sm font-bold text-white transition hover:bg-green-800"
+                      className="inline-flex min-h-11 items-center justify-center gap-2 rounded-md bg-green-800 text-sm font-bold text-white transition hover:bg-green-900"
                     >
                       <MessageCircle size={16} />
                       WhatsApp
@@ -349,7 +349,7 @@ export default function OffersPage() {
                 href="https://wa.me/919550776161?text=Hi%20I%20would%20like%20to%20check%20Supraja%20Direct%20Advantage%20options."
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex min-h-12 items-center justify-center gap-2 rounded-md bg-green-700 px-7 text-sm font-bold text-white transition hover:bg-green-800"
+                className="inline-flex min-h-12 items-center justify-center gap-2 rounded-md bg-green-800 px-7 text-sm font-bold text-white transition hover:bg-green-900"
               >
                 <MessageCircle size={17} />
                 WhatsApp Supraja Hotels
@@ -371,7 +371,7 @@ export default function OffersPage() {
           href="https://wa.me/919550776161?text=Hi%20I%20would%20like%20to%20check%20Supraja%20Direct%20Advantage%20offers."
           target="_blank"
           rel="noopener noreferrer"
-          className="inline-flex min-h-12 items-center justify-center gap-2 rounded-md bg-green-700 text-sm font-bold text-white"
+          className="inline-flex min-h-12 items-center justify-center gap-2 rounded-md bg-green-800 text-sm font-bold text-white"
         >
           <MessageCircle size={18} />
           WhatsApp

@@ -26,7 +26,7 @@ export default function HotelGallery({ hotelName, hero, gallery }: HotelGalleryP
       <div className="grid gap-3 overflow-hidden rounded-md md:grid-cols-[1.65fr_1fr] md:gap-3">
         <div className="group relative min-h-[260px] overflow-hidden bg-slate-100 sm:min-h-[460px] lg:min-h-[460px]">
           <SmartImage src={hero} alt={`${hotelName} exterior and property view`} fill className="object-cover transition duration-700 group-hover:scale-[1.025]" sizes="(max-width: 768px) 100vw, 62vw" />
-          <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/70 via-black/20 to-transparent p-6 pt-20 text-white"><p className="text-lg font-bold">{hotelName}</p><p className="mt-1 text-sm text-white/85">See the property before you book</p></div>
+          <div className="absolute inset-x-0 bottom-0 bg-black/80 p-6 text-white"><p className="text-lg font-bold">{hotelName}</p><p className="mt-1 text-sm text-white">See the property before you book</p></div>
         </div>
 
         <div className="grid grid-cols-2 gap-3">

@@ -46,7 +46,7 @@ export default function GalleryPage() {
             <p className="mt-5 max-w-2xl text-lg leading-8 text-slate-700">
               Browse real room, reception, exterior and guest-space photos from our hotels in Madhapur and Chandanagar, then open the property page for amenities, nearby landmarks and booking details.
             </p>
-            <Link href="/hotels" className="mt-8 inline-flex min-h-12 items-center gap-2 rounded-md bg-white px-7 text-sm font-bold text-slate-950">Compare Hotels <ArrowRight size={16} /></Link>
+            <Link href="/hotels" className="mt-8 inline-flex min-h-12 items-center gap-2 rounded-md border border-[#10263c] bg-white px-7 text-sm font-bold text-slate-950">Compare Hotels <ArrowRight size={16} /></Link>
           </div>
           <div className="grid grid-cols-2 gap-3">
             {lead.map((img, i) => (
@@ -73,14 +73,14 @@ export default function GalleryPage() {
                 </div>
                 <div className="flex gap-3">
                   <Link href={`/hotels/${hotel.slug}`} className="inline-flex min-h-11 items-center rounded-md border border-slate-300 bg-white px-5 text-sm font-bold">View Hotel</Link>
-                  <a href={`https://wa.me/91${hotel.whatsapp}`} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-11 items-center gap-2 rounded-md bg-green-600 px-5 text-sm font-bold text-white"><MessageCircle size={16} />WhatsApp</a>
+                  <a href={`https://wa.me/91${hotel.whatsapp}`} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-11 items-center gap-2 rounded-md bg-green-800 px-5 text-sm font-bold text-white"><MessageCircle size={16} />WhatsApp</a>
                 </div>
               </div>
               <div className="mt-8 grid gap-3 md:grid-cols-4">
                 {images.map((img, i) => (
                   <figure key={`${img}-${i}`} className={`group relative overflow-hidden rounded-[1.5rem] bg-slate-100 ${i === 0 ? "md:col-span-2 md:row-span-2 min-h-[360px]" : "min-h-[220px]"}`}>
                     <SmartImage src={img} alt={`${hotel.name} hotel photo ${i + 1}`} fill className="object-cover transition duration-700 group-hover:scale-105" sizes="(max-width:768px) 100vw, 25vw" />
-                    {i === 0 ? <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/70 to-transparent p-5 pt-16 text-white"><span className="font-bold">{hotel.name}</span></div> : null}
+                    {i === 0 ? <div className="absolute inset-x-0 bottom-0 bg-black/80 p-5 text-white"><span className="font-bold">{hotel.name}</span></div> : null}
                   </figure>
                 ))}
               </div>
@@ -97,14 +97,14 @@ export default function GalleryPage() {
           </div>
           <div className="flex gap-3">
             <a href="tel:+919550776161" className="inline-flex min-h-12 items-center gap-2 rounded-md bg-white px-6 text-sm font-bold text-slate-950"><Phone size={17} />Call</a>
-            <Link href="/contact" className="inline-flex min-h-12 items-center rounded-md bg-green-600 px-6 text-sm font-bold text-white">Contact Hotels</Link>
+            <Link href="/contact" className="inline-flex min-h-12 items-center rounded-md bg-green-800 px-6 text-sm font-bold text-white">Contact Hotels</Link>
           </div>
         </div>
       </section>
 
       <div className="fixed inset-x-0 bottom-0 z-50 grid grid-cols-2 border-t border-slate-200 bg-white p-2 shadow-sm md:hidden">
         <a href="tel:+919550776161" className="inline-flex min-h-12 items-center justify-center gap-2 text-sm font-bold"><Phone size={18} />Call</a>
-        <Link href="/contact" className="inline-flex min-h-12 items-center justify-center gap-2 rounded-md bg-green-600 text-sm font-bold text-white"><MessageCircle size={18} />Contact</Link>
+        <Link href="/contact" className="inline-flex min-h-12 items-center justify-center gap-2 rounded-md bg-green-800 text-sm font-bold text-white"><MessageCircle size={18} />Contact</Link>
       </div>
     </main>
   );

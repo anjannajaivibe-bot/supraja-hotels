@@ -54,7 +54,7 @@ export default function HotelEnquiryForm() {
     window.open(`https://wa.me/91${selectedProperty.whatsapp}?text=${encodeURIComponent(message)}`, "_blank", "noopener,noreferrer");
   }
 
-  const inputClass = "mt-2 w-full rounded-xl border border-slate-300 bg-white px-4 py-3 text-slate-950 outline-none focus:border-blue-700 focus:ring-2 focus:ring-blue-100";
+  const inputClass = "mt-2 w-full rounded-xl border border-slate-500 bg-white px-4 py-3 text-slate-950 placeholder:text-slate-600 outline-none focus:border-blue-700 focus:ring-2 focus:ring-blue-700";
 
   return (
     <form onSubmit={sendToWhatsApp} className="rounded-md border border-slate-200 bg-white p-6 shadow-sm md:p-8">
@@ -84,8 +84,8 @@ export default function HotelEnquiryForm() {
         <span>Send me Supraja Hotels offers, new stay guides and important updates by email or WhatsApp. I can unsubscribe anytime.</span>
       </label>
       <div className="mt-5 grid gap-3 sm:grid-cols-2">
-        <button type="submit" disabled={!selectedProperty} className="inline-flex min-h-12 items-center justify-center gap-2 rounded-xl bg-green-600 px-6 font-bold text-white hover:bg-green-700 disabled:cursor-not-allowed disabled:opacity-50"><MessageCircle size={18} />Send via WhatsApp</button>
-        {selectedProperty ? <a href={`tel:+91${selectedProperty.phone}`} className="inline-flex min-h-12 items-center justify-center gap-2 rounded-xl border-2 border-blue-800 px-6 font-bold text-blue-800 hover:bg-blue-50"><Phone size={18} />Call {selectedProperty.phone}</a> : <span className="inline-flex min-h-12 items-center justify-center gap-2 rounded-xl border-2 border-slate-200 px-6 font-bold text-slate-400"><Phone size={18} />Select hotel to call</span>}
+        <button type="submit" disabled={!selectedProperty} className="inline-flex min-h-12 items-center justify-center gap-2 rounded-xl bg-green-800 px-6 font-bold text-white hover:bg-green-900 disabled:cursor-not-allowed disabled:opacity-50"><MessageCircle size={18} />Send via WhatsApp</button>
+        {selectedProperty ? <a href={`tel:+91${selectedProperty.phone}`} className="inline-flex min-h-12 items-center justify-center gap-2 rounded-xl border-2 border-blue-800 px-6 font-bold text-blue-800 hover:bg-blue-50"><Phone size={18} />Call {selectedProperty.phone}</a> : <span className="inline-flex min-h-12 items-center justify-center gap-2 rounded-xl border-2 border-slate-300 px-6 font-bold text-slate-600"><Phone size={18} />Select hotel to call</span>}
       </div>
       <p className="mt-3 text-xs leading-5 text-slate-500">WhatsApp opens with your enquiry details ready to send to the selected hotel.</p>
     </form>

@@ -61,7 +61,7 @@ export default function ContactPage() {
                 <div className="relative h-64">
                   <SmartImage src={h.images.hero} alt={h.seo.featuredImageAlt} fill className="object-cover" sizes="(max-width:1024px) 100vw,33vw" />
                   <div className="absolute inset-0 bg-gradient-to-t from-black/65 to-transparent" />
-                  <div className="absolute inset-x-0 bottom-0 p-5 text-white">
+                  <div className="absolute inset-x-0 bottom-0 bg-black/80 p-5 text-white">
                     <p className="flex items-center gap-2 text-sm"><MapPin size={15} />{h.location}</p>
                     <h3 className="mt-2 text-2xl font-bold">{h.name}</h3>
                   </div>
@@ -74,7 +74,7 @@ export default function ContactPage() {
                   </div>
                   <div className="mt-6 grid grid-cols-2 gap-2">
                     <a href={`tel:+91${h.phone}`} className="inline-flex min-h-11 items-center justify-center gap-2 rounded-md border border-slate-300 text-sm font-bold"><Phone size={16} />Call</a>
-                    <a href={`https://wa.me/91${h.whatsapp}?text=Hi%20I%20would%20like%20to%20check%20room%20availability%20at%20${encodeURIComponent(h.name)}`} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-11 items-center justify-center gap-2 rounded-md bg-green-600 text-sm font-bold text-white"><MessageCircle size={16} />WhatsApp</a>
+                    <a href={`https://wa.me/91${h.whatsapp}?text=Hi%20I%20would%20like%20to%20check%20room%20availability%20at%20${encodeURIComponent(h.name)}`} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-11 items-center justify-center gap-2 rounded-md bg-green-800 text-sm font-bold text-white"><MessageCircle size={16} />WhatsApp</a>
                   </div>
                   <Link href={`/hotels/${h.slug}`} className="mt-4 inline-block text-sm font-bold text-blue-800 hover:underline">View rooms, amenities & location</Link>
                 </div>
@@ -99,14 +99,14 @@ export default function ContactPage() {
             <p className="text-sm font-bold uppercase tracking-[0.2em] text-amber-300">Not Sure Which Hotel?</p>
             <h3 className="mt-3 text-2xl font-bold">Tell Us Where You Need to Be</h3>
             <p className="mt-4 leading-7 text-slate-300">Share your destination in Madhapur, HITEC City, Chandanagar, Lingampally, BHEL or Miyapur and we will help you identify the most suitable Supraja Hotel.</p>
-            <a href="https://wa.me/919550776161?text=Hi%20I%20need%20help%20choosing%20a%20Supraja%20Hotel" target="_blank" rel="noopener noreferrer" className="mt-6 inline-flex min-h-12 items-center gap-2 rounded-md bg-green-600 px-6 text-sm font-bold"><MessageCircle size={17} />Ask on WhatsApp</a>
+            <a href="https://wa.me/919550776161?text=Hi%20I%20need%20help%20choosing%20a%20Supraja%20Hotel" target="_blank" rel="noopener noreferrer" className="mt-6 inline-flex min-h-12 items-center gap-2 rounded-md bg-green-800 px-6 text-sm font-bold text-white"><MessageCircle size={17} />Ask on WhatsApp</a>
           </div>
         </div>
       </section>
 
       <div className="fixed inset-x-0 bottom-0 z-50 grid grid-cols-2 border-t border-slate-200 bg-white p-2 shadow-sm md:hidden">
         <a href="tel:+919550776161" className="inline-flex min-h-12 items-center justify-center gap-2 text-sm font-bold"><Phone size={18} />Call</a>
-        <a href="https://wa.me/919550776161" target="_blank" rel="noopener noreferrer" className="inline-flex min-h-12 items-center justify-center gap-2 rounded-md bg-green-600 text-sm font-bold text-white"><MessageCircle size={18} />WhatsApp</a>
+        <a href="https://wa.me/919550776161" target="_blank" rel="noopener noreferrer" className="inline-flex min-h-12 items-center justify-center gap-2 rounded-md bg-green-800 text-sm font-bold text-white"><MessageCircle size={18} />WhatsApp</a>
       </div>
     </main>
   );

@@ -97,7 +97,7 @@ export default function HotelsPage() {
                   </div>
                   <div className="mt-6 grid grid-cols-2 gap-2">
                     <a href={`tel:+91${hotel.phone}`} className="inline-flex min-h-11 items-center justify-center gap-2 rounded-md border border-slate-300 text-sm font-bold"><Phone size={16} />Call</a>
-                    <a href={`https://wa.me/91${hotel.whatsapp}?text=Hi%20I%20would%20like%20to%20check%20room%20availability%20at%20${encodeURIComponent(hotel.name)}`} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-11 items-center justify-center gap-2 rounded-md bg-green-600 text-sm font-bold text-white"><MessageCircle size={16} />WhatsApp</a>
+                    <a href={`https://wa.me/91${hotel.whatsapp}?text=Hi%20I%20would%20like%20to%20check%20room%20availability%20at%20${encodeURIComponent(hotel.name)}`} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-11 items-center justify-center gap-2 rounded-md bg-green-800 text-sm font-bold text-white"><MessageCircle size={16} />WhatsApp</a>
                   </div>
                   <Link href={`/hotels/${hotel.slug}`} className="mt-4 inline-flex items-center gap-2 text-sm font-bold text-blue-800 hover:underline">View rooms, amenities & location <ArrowRight size={15} /></Link>
                 </div>
@@ -115,14 +115,14 @@ export default function HotelsPage() {
               <h2 className="mt-3 text-3xl font-medium font-serif text-balance">Tell Us the Area You Are Visiting</h2>
               <p className="mt-3 max-w-2xl text-slate-300">Share your destination in Hyderabad and we will point you to the most suitable Supraja Hotel based on location.</p>
             </div>
-            <a href="https://wa.me/919550776161?text=Hi%20I%20need%20help%20choosing%20a%20Supraja%20Hotel" target="_blank" rel="noopener noreferrer" className="inline-flex min-h-12 items-center justify-center gap-2 rounded-md bg-green-600 px-7 text-sm font-bold"><MessageCircle size={17} />Ask on WhatsApp</a>
+            <a href="https://wa.me/919550776161?text=Hi%20I%20need%20help%20choosing%20a%20Supraja%20Hotel" target="_blank" rel="noopener noreferrer" className="inline-flex min-h-12 items-center justify-center gap-2 rounded-md bg-green-800 px-7 text-sm font-bold text-white"><MessageCircle size={17} />Ask on WhatsApp</a>
           </div>
         </div>
       </section>
 
       <div className="fixed inset-x-0 bottom-0 z-50 grid grid-cols-2 border-t border-slate-200 bg-white p-2 shadow-sm md:hidden">
         <a href="tel:+919550776161" className="inline-flex min-h-12 items-center justify-center gap-2 text-sm font-bold"><Phone size={18} />Call</a>
-        <a href="https://wa.me/919550776161" target="_blank" rel="noopener noreferrer" className="inline-flex min-h-12 items-center justify-center gap-2 rounded-md bg-green-600 text-sm font-bold text-white"><MessageCircle size={18} />WhatsApp</a>
+        <a href="https://wa.me/919550776161" target="_blank" rel="noopener noreferrer" className="inline-flex min-h-12 items-center justify-center gap-2 rounded-md bg-green-800 text-sm font-bold text-white"><MessageCircle size={18} />WhatsApp</a>
       </div>
     </main>
   );

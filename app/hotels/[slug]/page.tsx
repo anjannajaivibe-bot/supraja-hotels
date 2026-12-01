@@ -173,10 +173,10 @@ export default async function HotelPage({ params }: Props) {
                 ))}
               </div>
               <div className="mt-7 flex flex-col gap-3 sm:flex-row">
-                <a href={whatsapp} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-12 items-center justify-center gap-2 rounded-md bg-green-600 px-7 text-sm font-bold text-white shadow-xl transition hover:bg-green-700"><MessageCircle size={18} />Check Availability</a>
+                <a href={whatsapp} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-12 items-center justify-center gap-2 rounded-md bg-green-800 px-7 text-sm font-bold text-white shadow-xl transition hover:bg-green-900"><MessageCircle size={18} />Check Availability</a>
                 <a href={`tel:+91${hotel.phone}`} className="inline-flex min-h-12 items-center justify-center gap-2 rounded-md border border-[#10263c] bg-white px-7 text-sm font-semibold text-[#10263c] transition hover:bg-slate-100"><Phone size={18} />Call Hotel</a>
                 {hotel.googleBusinessUrl ? (
-                  <a href={hotel.googleBusinessUrl} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-12 items-center justify-center gap-2 rounded-md border border-[#d8cdb9] bg-white px-6 text-sm font-bold text-[#10263c] backdrop-blur-sm transition hover:bg-[#f8f5ef]"><Navigation size={17} />Directions</a>
+                  <a href={hotel.googleBusinessUrl} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-12 items-center justify-center gap-2 rounded-md border border-[#10263c] bg-white px-6 text-sm font-bold text-[#10263c] backdrop-blur-sm transition hover:bg-[#f8f5ef]"><Navigation size={17} />Directions</a>
                 ) : null}
               </div>
             </div>
@@ -244,7 +244,7 @@ export default async function HotelPage({ params }: Props) {
                 <p className="mt-4 text-xs uppercase tracking-wider text-slate-400">Location</p>
                 <p className="mt-1 text-sm leading-6">{hotel.location}</p>
               </div>
-              <a href={whatsapp} target="_blank" rel="noopener noreferrer" className="mt-6 flex min-h-12 items-center justify-center gap-2 rounded-md bg-green-600 px-5 text-sm font-bold"><MessageCircle size={17} />WhatsApp Hotel</a>
+              <a href={whatsapp} target="_blank" rel="noopener noreferrer" className="mt-6 flex min-h-12 items-center justify-center gap-2 rounded-md bg-green-800 px-5 text-sm font-bold text-white"><MessageCircle size={17} />WhatsApp Hotel</a>
               <a href={`tel:+91${hotel.phone}`} className="mt-3 flex min-h-12 items-center justify-center gap-2 rounded-md bg-white px-5 text-sm font-bold text-slate-950"><Phone size={17} />Call Hotel</a>
             </aside>
           </div>
@@ -320,14 +320,14 @@ export default async function HotelPage({ params }: Props) {
             </div>
             <div className="flex flex-col gap-3 sm:flex-row">
               <a href={`tel:+91${hotel.phone}`} className="inline-flex min-h-12 items-center justify-center gap-2 rounded-md bg-white px-7 text-sm font-bold text-slate-950"><Phone size={17} />Call Hotel</a>
-              <a href={whatsapp} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-12 items-center justify-center gap-2 rounded-md bg-green-600 px-7 text-sm font-bold"><MessageCircle size={17} />WhatsApp</a>
+              <a href={whatsapp} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-12 items-center justify-center gap-2 rounded-md bg-green-800 px-7 text-sm font-bold text-white"><MessageCircle size={17} />WhatsApp</a>
             </div>
           </div>
         </section>
 
         <div className="fixed inset-x-0 bottom-0 z-50 grid grid-cols-2 border-t border-slate-200 bg-white p-2 shadow-sm md:hidden">
           <a href={`tel:+91${hotel.phone}`} className="inline-flex min-h-12 items-center justify-center gap-2 rounded-md text-sm font-bold text-slate-950"><Phone size={18} />Call Hotel</a>
-          <a href={whatsapp} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-12 items-center justify-center gap-2 rounded-md bg-green-600 text-sm font-bold text-white"><MessageCircle size={18} />Check Availability</a>
+          <a href={whatsapp} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-12 items-center justify-center gap-2 rounded-md bg-green-800 text-sm font-bold text-white"><MessageCircle size={18} />Check Availability</a>
         </div>
       </main>
     </>
