@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import Link from "next/link";
+import Image from "next/image";
 import { usePathname } from "next/navigation";
 import {
   Phone,
@@ -116,13 +117,13 @@ export default function Header() {
 
   return (
     <header className="sticky top-0 z-50 m-0 block bg-white/95 backdrop-blur-md !border-b !border-[#e6e0d6]">
-      <div className="container-custom flex items-center justify-between gap-3 py-3.5">
+      <div className="container-custom flex items-center justify-between gap-3 py-2.5">
         <Link
           href="/"
-          className="shrink-0 text-xl font-semibold tracking-tight text-[#10263c] xl:text-2xl"
+          className="flex shrink-0 items-center gap-3"
           onClick={closeMenu}
         >
-          Supraja Hotels
+          <Image src="/logos/Logo.webp" alt="Supraja Hotels" width={140} height={64} className="h-12 w-auto max-w-[150px] object-contain sm:h-14" />
         </Link>
 
         <nav className="hidden items-center gap-4 lg:flex xl:gap-6">
@@ -201,7 +202,7 @@ export default function Header() {
           <a
             href={general ? "/contact" : `tel:+91${contact.phone}`}
             aria-label={general ? "Choose a hotel to call" : `Call ${contact.label} at ${contact.phone}`}
-            className="flex items-center gap-2 rounded-full bg-[#10263c] px-4 py-2.5 text-sm font-semibold text-white transition hover:bg-blue-900"
+            className="flex items-center gap-2 rounded-md bg-[#10263c] px-4 py-2.5 text-sm font-semibold text-white transition hover:bg-blue-900"
           >
             <Phone size={16} />
             {general ? "Choose Hotel" : contact.phone}
@@ -212,7 +213,7 @@ export default function Header() {
             target={general ? undefined : "_blank"}
             rel="noopener noreferrer"
             aria-label={general ? "Check hotel availability" : `Contact ${contact.label} on WhatsApp`}
-            className="flex items-center gap-2 rounded-full bg-green-700 px-4 py-2.5 text-sm font-semibold text-white transition hover:bg-green-700"
+            className="flex items-center gap-2 rounded-md bg-green-700 px-4 py-2.5 text-sm font-semibold text-white transition hover:bg-green-700"
           >
             <MessageCircle size={16} />
             {general ? "Check Rooms" : "WhatsApp"}

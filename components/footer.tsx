@@ -6,10 +6,10 @@ export default function Footer() {
 
   return (
     <footer className="bg-[#10263c] text-white">
-      <div className="container-custom px-4 py-16">
-        <div className="grid gap-12 md:grid-cols-2 lg:grid-cols-4">
+      <div className="container-custom py-12">
+        <div className="grid gap-8 md:grid-cols-2 lg:grid-cols-4">
           <div>
-            <h2 className="text-2xl font-semibold text-amber-400">Supraja Hotels</h2>
+            <h2 className="font-serif text-3xl text-[#e4c68c]">Supraja Hotels</h2>
             <p className="mt-5 text-sm leading-7 text-slate-300">
               Hotels in Hyderabad for business trips, family visits and short stays. Choose Madhapur near HITEC City or Chandanagar near Lingampally, BHEL and Miyapur, then contact the hotel directly to book.
             </p>
@@ -57,7 +57,7 @@ export default function Footer() {
             </p>
             <a
               href="/contact"
-              className="mt-5 inline-block rounded-full bg-green-600 px-5 py-3 text-sm font-semibold text-white transition hover:bg-green-700"
+              className="mt-5 inline-block rounded-md bg-green-700 px-5 py-3 text-sm font-semibold text-white transition hover:bg-green-700"
             >
               Choose a Hotel & Enquire
             </a>
